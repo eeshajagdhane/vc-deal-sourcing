@@ -13,13 +13,6 @@
       "similarity": 0.6539999842643738
     },
     {
-      "name": "Lark",
-      "industry_primary": "Industrials",
-      "website_domain": "larkagents.com",
-      "score": 39.19,
-      "similarity": 0.6349999904632568
-    },
-    {
       "name": "Grep AI",
       "industry_primary": "B2B",
       "website_domain": "grep.ai",
@@ -30,8 +23,8 @@
       "name": "horizontal.",
       "industry_primary": "Industrials",
       "website_domain": "horizontal-tech.com",
-      "score": 33.57,
-      "similarity": 0.6299999952316284
+      "score": 33.82,
+      "similarity": 0.6330000162124634
     },
     {
       "name": "Atlia",
@@ -39,6 +32,13 @@
       "website_domain": "atlia.com",
       "score": 47.23,
       "similarity": 0.6200000047683716
+    },
+    {
+      "name": "Alkera AI",
+      "industry_primary": "B2B",
+      "website_domain": "alkera.ai",
+      "score": 59.54,
+      "similarity": 0.6179999709129333
     }
   ]
 }
