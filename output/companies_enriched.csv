@@ -1,54 +1,40 @@
 company_id,name,website_domain,description,industry_primary,verticals,year_founded,hq_city,hq_state,hq_country,funding_total_usd,last_round_type,last_round_size_usd,last_round_date,filing_count,source,github_stars,github_activity_90d,hn_mentions,hn_points,open_job_postings
-c_4587ebae1147,"Frontier Pharma, Inc.",,,Pharmaceuticals,,2023.0,LAKE FOREST,IL,US,19996470.0,Later,19996470.0,2026-12-07,1,edgar,,,,,
-c_0e65294874d4,"MBW Technologies, LLC",,,Other Technology,,,BARRINGTON,IL,US,4000000.0,Early,4000000.0,2026-12-07,1,edgar,,,,,
-c_b42b03bb7a88,Atlas Fusion Inc.,,,Other Technology,,2025.0,SEATTLE,WA,US,6907299.0,Early,6907299.0,2026-12-07,1,edgar,,,,,
-c_b601b78f8c8f,Boozy Blocks LLC,,,Other,,2026.0,NEW CANAAN,CT,US,550000.0,Seed,550000.0,2026-12-07,1,edgar,,,,,
-c_f2135e4b9f11,Intelligent Talking Dog LLC,,,Other,,2026.0,SPRINGFIELD,PA,US,3000000.0,Early,3000000.0,2026-12-07,1,edgar,,,,,
-c_1b49475885ce,"Kivanti, Inc.",,,Computers,,2026.0,Los Altos,CA,US,1500000.0,Seed,1500000.0,2026-12-07,1,edgar,,,,,
-c_60bd8b83b9f2,See ALL Partners LLC,,,Other Health Care,,2023.0,NASHUA,NH,US,,Seed,,2026-12-07,1,edgar,,,,,
-c_bf84c2f49387,Nox Metals Inc.,,,Other Technology,,2025.0,FERNDALE,MI,US,41161401.0,Later,41161401.0,2026-12-07,1,edgar,,,,,
-c_d08ded1e8153,"Internet Racing League, Inc.",,,Other,,2025.0,MIAMI,FL,US,3000000.0,Early,3000000.0,2026-12-07,1,edgar,,,,,
-c_8299c87ebf90,"Sierra Madre Systems, Inc.",,,Other Technology,,2026.0,LOS ANGELES,CA,US,,Seed,,2026-12-07,1,edgar,,,,,
-c_79636a08c819,MORETOMORROW LLC,,,Other,,2026.0,NEW YORK,NY,US,8500000.0,Early,8500000.0,2026-12-07,1,edgar,,,,,
-c_3f1c898ca79a,"Turing I, a series of Wefunds LLC",,,Other,,2026.0,HENDERSON,NV,US,,Seed,,2026-12-07,2,edgar,,,,,
-c_71465541262b,"SMART Tire Company, Inc. I, a series of Capitalize Investments LLC",,,Other,,2026.0,HENDERSON,NV,US,,Seed,,2026-12-07,1,edgar,,,,,
-c_5df9431d2100,"Faraday Labs I, a series of Capitalize Investments LLC",,,Other,,2026.0,HENDERSON,NV,US,,Seed,,2026-12-07,1,edgar,,,,,
-c_37c18a132018,Kestrel Defense Systems Inc.,,,Other Technology,,2026.0,VENTURA,CA,US,120000.0,Pre-Seed,120000.0,2026-12-07,1,edgar,,,,,
-c_e3fbd82449b8,"VelociTx I, a series of Capitalize Investments LLC",,,Other,,2026.0,HENDERSON,NV,US,,Seed,,2026-12-07,1,edgar,,,,,
-c_abb520e67958,"RL Bio I, a series of Capitalize Investments LLC",,,Other,,2026.0,HENDERSON,NV,US,,Seed,,2026-12-07,1,edgar,,,,,
-c_d6dd5540dd98,"Forecast QP II, a series of Wefunds LLC",,,Other,,2026.0,HENDERSON,NV,US,,Seed,,2026-12-07,2,edgar,,,,,
-c_7979daefb16c,"Sentry QP I, a series of Wefunds LLC",,,Other,,2026.0,HENDERSON,NV,US,,Seed,,2026-12-07,1,edgar,,,,,
-c_1c0ba645ebac,"Bequest Asset Management I, a series of Capitalize Investments LLC",,,Other,,2026.0,HENDERSON,NV,US,,Seed,,2026-12-07,1,edgar,,,,,
-c_8ea9605ea5cf,"Olympian Motors, Inc. IV, a series of Capitalize Investments LLC",,,Other,,2026.0,HENDERSON,NV,US,,Seed,,2026-12-07,1,edgar,,,,,
-c_4e84e4f27946,"PulsePoint EP, LLC",,,Other Health Care,,2026.0,TAMPA,FL,US,150000.0,Pre-Seed,150000.0,2026-12-07,1,edgar,,,,,
-c_86964d6d8b0b,Synap Biotech Inc.,,,Biotechnology,,2023.0,NORFOLK,VA,US,1000000.0,Seed,1000000.0,2026-12-07,1,edgar,,,,,
-c_1edbd9389190,"Thinking Schematics, Inc.",,,Other,,2026.0,COLORADO SPRINGS,CO,US,500000.0,Seed,500000.0,2026-12-07,1,edgar,,,,,
-c_8a87ba86aa1d,"PACE Healthcare Capital SPV Project Care II, LLC",,,Other,,2026.0,CHICAGO,IL,US,1000000.0,Seed,1000000.0,2026-12-07,1,edgar,,,,,
-c_1d0222f435f4,Rhofin Inc.,,,Other Technology,,2026.0,WILMINGTON,DE,US,,Seed,,2026-12-07,1,edgar,,,,,
-c_dce0a3354333,"ALCHEDATA AI, INC",,,Other Technology,,2024.0,SUNNYVALE,CA,US,5000000.0,Early,5000000.0,2026-12-07,1,edgar,,,,,
-c_55b113a9b86c,"PlayerSense Systems, Inc.",,,Other Technology,,2025.0,ATLANTA,GA,US,1000000.0,Seed,1000000.0,2026-12-07,1,edgar,,,,,
-c_79704ac0e20d,"SonarSource, Inc",,,Other Technology,,2025.0,AUSTIN,TX,US,,Seed,,2026-12-07,1,edgar,,,,,
-c_94916fe57868,"Neela Therapeutics, Inc.",,,Other Health Care,,2025.0,LUNENBURG,MA,US,21510000.0,Later,21510000.0,2026-12-07,1,edgar,,,,,
-c_7b95db7cbcb4,Demand AI Group Inc,,,Other,,2025.0,GREENWOOD,CO,US,1013500.0,Seed,1013500.0,2026-12-07,1,edgar,,,,,
-c_8f04ee2cba62,"Parnassus Labs, Inc.",,,Other Technology,,2022.0,SAN FRANCISCO,CA,US,79999730.0,Later,79999730.0,2026-12-07,1,edgar,,,,,
-c_94a7f9b85fb7,"Blend SPV, LLC",,,Other Technology,,2025.0,SAVANNAH,GA,US,,Seed,,2026-12-07,1,edgar,,,,,
-c_71ef457f7781,PowerBox Technology Inc.,,,Other Technology,,2024.0,CHAMPAIGN,IL,US,4500000.0,Early,4500000.0,2026-12-07,1,edgar,,,,,
-c_beb0c265489e,Superhuman Platform Inc.,,,Other Technology,,,SAN FRANCISCO,CA,US,19677836.0,Later,19677836.0,2026-12-07,1,edgar,,,,,
-c_eb4293a9cf4e,"Stridar, Inc.",,,Other,,2024.0,DENVER,CO,US,800000.0,Seed,800000.0,2026-12-07,1,edgar,,,,,
-c_4f88ed826ae9,"RapidFire AI, Inc.",,,Other Technology,,2022.0,Mountain View,CA,US,5006100.0,Early,5006100.0,2026-12-07,1,edgar,,,,,
-c_c624be87029c,"Osheru, Inc.",,,Other Health Care,,2021.0,BEND,OR,US,5000000.0,Early,5000000.0,2026-12-07,1,edgar,,,,,
-c_b277075df864,"Method Security, Inc.",,,Other Technology,,2023.0,NEW YORK,NY,US,5499999.0,Early,5499999.0,2026-12-07,1,edgar,,,,,
-c_034cd52581dd,37-11 Hotel Lender LLC,,,Other,,,FRESH MEADOWS,NY,US,,Seed,,2026-12-07,1,edgar,,,,,
-c_9e0c4355091a,"Prosper Tech, Inc.",,,Other Technology,,2023.0,NEW YORK,NY,US,33302500.0,Later,33302500.0,2026-12-07,1,edgar,,,,,
-c_7bd2cf67cb69,"Birdstop, Inc.",,,Other Technology,,,DETROIT,MI,US,4750000.0,Early,4750000.0,2026-12-07,1,edgar,,,,,
-c_8e7b1373b612,"VitriVax, Inc.",,,Biotechnology,,,BOULDER,CO,US,86866987.0,Later,86866987.0,2026-12-07,1,edgar,,,,,
-c_3d9d76d03198,RaySecur Inc.,,,Other Technology,,,Westwood,MA,US,4000000.0,Early,4000000.0,2026-12-07,1,edgar,,,,,
-c_9e12d51b487f,"OPEN DOORS PARTNERS, LLC",,,Other,,,WOODSIDE,CA,US,1021785.0,Seed,,2026-12-07,2,edgar,,,,,
-c_3ea78cf6668d,"WORLD TREE USA, LLC",,,Other,,,Irvine,CA,US,2000000.0,Seed,2000000.0,2026-12-07,1,edgar,,,,,
-c_2915007153e0,"Pleural Dynamics, Inc.",,,Biotechnology,,,Wayzata,MN,US,4000000.0,Early,4000000.0,2026-12-07,1,edgar,,,,,
-c_8c1a6b7f453a,"Lupl, Inc.",,,Other Technology,,,RESTON,VA,US,1250000.0,Seed,1250000.0,2026-12-07,1,edgar,,,,,
-c_ad3fcea2f54d,Pi Health Inc.,,,Other Technology,,2023.0,CAMBRIDGE,MA,US,17589593.0,Later,17589593.0,2026-12-07,1,edgar,,,,,
-c_86ca1a3a0a2b,Sky Holdco Corp,,,Other,,,NEW YORK,NY,US,2473128.0,Seed,2473128.0,2026-12-07,1,edgar,,,,,
+c_fc86b7d0dfc8,"Newport News URS Solutions, LLC",,,Other Health Care,,2026.0,ROUND ROCK,TX,US,84547.0,Pre-Seed,84547.0,2026-12-15,1,edgar,,,,,
+c_c9b129d76407,Kenomic Inc.,,,Other Technology,,2026.0,ALCOBENDAS,U3,US,,Seed,,2026-12-15,1,edgar,,,,,
+c_ef9ea1ca51e0,"Copal, Inc.",,,Manufacturing,,2026.0,SAN JOSE,CA,US,773000.0,Seed,773000.0,2026-12-15,1,edgar,,,,,
+c_61f36c067987,"Black Market Share, Inc.",,,Other Technology,,2025.0,BEND,OR,US,2000000.0,Seed,2000000.0,2026-12-15,1,edgar,,,,,
+c_b6345bb640d6,DILEDGER LLC,,,Business Services,,2026.0,New York,NY,US,2000000.0,Seed,2000000.0,2026-12-15,1,edgar,,,,,
+c_50e6ad54bf10,"Harbor OpCo, Inc.",,,Other Technology,,2026.0,DOVER,DE,US,3377974.0,Early,3377974.0,2026-12-15,1,edgar,,,,,
+c_df2af50f0a55,Federated Biologics Inc.,,,Biotechnology,,2026.0,ALEXANDRIA,C3,US,26819950.0,Later,26819950.0,2026-12-15,1,edgar,,,,,
+c_629d4df3dfbb,"Better Life Health, Inc.",,,Other Health Care,,2024.0,DOVER,DE,US,124999982.0,Later,124999982.0,2026-12-15,1,edgar,,,,,
+c_bf591d23747c,Huaxia Shares Ltd.,,,Other Technology,,2026.0,San Jose,CA,US,,Seed,,2026-12-15,1,edgar,,,,,
+c_7f8673e60dfc,"Aseko, Inc.",,,Other Technology,,,ATLANTA,GA,US,6000000.0,Early,6000000.0,2026-12-15,1,edgar,,,,,
+c_96dd356d59b0,Nevermore UK Production Ltd Liability Co,,,Other,,2026.0,NEW YORK,NY,US,760000.0,Seed,760000.0,2026-12-14,1,edgar,,,,,
+c_8574b495486d,"Veriti Intelligence, Inc",,,Other Technology,,2026.0,JACKSON,MI,US,1500000.0,Seed,1500000.0,2026-12-14,1,edgar,,,,,
+c_7607e90f5604,ServeUS Holdings LLC,,,Other,,2026.0,COS COB,CT,US,325000.0,Pre-Seed,325000.0,2026-12-14,1,edgar,,,,,
+c_a96bfc432014,"Archimedes Vascular, Inc.",,,Other Health Care,,2023.0,IRVINE,CA,US,16599993.0,Later,16599993.0,2026-12-14,1,edgar,,,,,
+c_3eef78718e3a,NeuroVance Deep TMS LLC,,,Business Services,,2026.0,SAN DIEGO,CA,US,300000.0,Pre-Seed,300000.0,2026-12-14,1,edgar,,,,,
+c_027e6693e19b,3D-P3 LLC,,,Other,,2026.0,LITCHFIELD,MN,US,10000000.0,Early,10000000.0,2026-12-14,1,edgar,,,,,
+c_48f5f3671164,Blue Carbon Materials LLC,,,Manufacturing,,2026.0,YABUCOA,PR,US,5940000.0,Early,5940000.0,2026-12-14,1,edgar,,,,,
+c_09052e5400be,"Sportiv, Inc.",,,Other,,2026.0,NEW YORK,NY,US,4719998.0,Early,4719998.0,2026-12-14,1,edgar,,,,,
+c_fd78d85bfa26,"Dimeback, Inc.",,,Other Technology,,2026.0,PFLUGERVILLE,TX,US,40000.0,Pre-Seed,40000.0,2026-12-14,1,edgar,,,,,
+c_275cce5579a4,"Alita Technologies, Inc.",,,Other Technology,,2024.0,Mount Pleasant,SC,US,3500000.0,Early,3500000.0,2026-12-14,1,edgar,,,,,
+c_3ebfe97cc862,"CCP Vancouver Oak Creek, LLC",,,Other,,2025.0,HEBER CITY,UT,US,15750000.0,Later,15750000.0,2026-12-14,1,edgar,,,,,
+c_be12f5458315,ACTA Funds Master Series Resilience LLC,,,Other,,2026.0,CHARLESTON,SC,US,50000000.0,Later,50000000.0,2026-12-14,1,edgar,,,,,
+c_6dc991c4638c,"Phoenix Kinetics Holdings, Inc.",,,Other Health Care,,2025.0,MEMPHIS,TN,US,15397517.0,Later,15397517.0,2026-12-14,1,edgar,,,,,
+c_5efc4b754a65,Sculpta,sculpta.bio,Ground truth biological training data,Healthcare,"AI-powered Drug Discovery, Biotech, Data Science",,San Francisco,CA,US,,,,,0,yc,,,,,
+c_bd6cda895929,Before Health,before.co,Building the last wearable.,Healthcare,"Consumer Health Services, Biotech, Digital Health, Women's Health",,San Francisco,CA,US,,,,,0,yc,,,,,
+c_68521f52c44c,Valkai,valkai.com,"Valkai deploys agent systems that accelerate the world's largest pharma, biotech, and medical device companies.",Healthcare,"Medical Devices, Biotech",,New York City,NY,US,,,,,0,yc,,,,,
+c_8ee2022b05c2,Jog,usejog.com,"Jog is a faster, cheaper and more reliable way to run CI. Jog runs your GitHub Actions jobs for 80% less than GitHub, and 70% less than Blacksmith. 
+
+Switching to Jog is a one-line change. Billed by the second. No subscription and no minimum spend.
+
+We have run the CI gamut with more than enough scar tissue to show for it (we spent $50K/month on CI before Jog). Agents are getting better and making the CI problem worse, so we built Jog to solve CI. We’re starting with CI runners that are faster and cheaper than existing solutions. But there’s so much more to do!
+
+We’ve grown to hundreds of customers and 7 figures in less than a month. 
+
+If you’re fighting CI today, try out Jog.",B2B,"B2B, Infrastructure",,San Francisco,CA,US,,,,,0,yc,,,,,
+c_8920ab6adaaa,Sisyphus Labs,sisyphuslabs.ai,"Dori, the super-agent that works like you",B2B,"Developer Tools, Open Source, AI Assistant",,Seoul,Seoul,South Korea,,,,,0,yc,,,,,
 c_91e49982d9f2,Mogura,mogura.ai,"Mogura is an answer engine optimization (AEO) company. More people now ask ChatGPT, Claude and Gemini what to buy, and the answer often leaves a brand out or gets it wrong. We measure what those assistants say about you, find out why, and fix it.
 
 We also run Mogura Labs, where we build Biz, an AI agent that runs small businesses on its own. It's how we learn what agents actually do when nobody is steering them.",B2B,"B2B, Marketing",,San Francisco,CA,US,,,,,0,yc,,,,,
@@ -85,7 +71,7 @@ Even if this falls on deaf ears, our data and compute efficiency alone will be t
 Our next steps are to 1. improve our model and evaluate it through custom benchmarking for science and creativity that the frontier labs don't respect enough to replicate and 2. etch our unified model weights into an ASIC so we can generate 15,000+ tokens/second directly onboard our soft robotic arms without wasting latency pinging to a rack. We will ultimately allow people to deploy this kind of unified super-intelligence wherever they want in the world. We will democratize access to the intelligence that enables the disease eradication that Dario touts before he does. 
 
 If we don't make strong progress within 18 months, no one will. SF is plagued by schleppy ideas that are either trivial or banal, and no one amongst the masses seems to care or notice as they guzzle down the promise of a godlike super-intelligence being fed to them from above. Those who do, don't have the ML, math, physics, and scaling background to do anything about it. Their voices will be forever lost, and history will soon forget their cries. But as Margaret Atwood wrote in her sequel to The Handmaid's Tale, ""very little in history is inevitable.""  ",Industrials,"Deep Learning, Machine Learning, Robotics, AI",,San Francisco,CA,US,,,,,0,yc,,,,,
-c_46442ccfd5b7,Infinilearn,infinilearn.com,"Infinilearn is a retro-style math RPG for grades 3-9. Explore a story-driven world, battle monsters using math, and progress through an epic adventure.
+c_46442ccfd5b7,Infinilearn,infinilearn.com,"Infinilearn is a retro-style math RPG for grades 2-9. Explore a story-driven world, battle monsters using math, and progress through an epic adventure.
 
 How it works:
 - Create your custom character
@@ -133,8 +119,8 @@ The companies in this $29B industry can’t be replaced, these firms are built o
 c_eae45aa9dfce,Central Blue,centralblue.ai,"Spacecraft today have to generate all their own power, which caps what can be built and operated in orbit. Central Blue is building the power grid for space: satellites that collect sunlight and beam power by laser to receiver panels on other spacecraft.
 
 Our first power-beaming prototype is nearly complete in Seattle, with a laser-powered propulsion demonstration planned with Wave Motion Launch Technologies. Our CORE software will let the power satellites detect faults and recover on their own, keeping the grid running around the clock.",Industrials,"Space Exploration, Aerospace, Defense",,San Francisco,CA,US,,,,,0,yc,,,,,
-c_98b441d3622a,Asterline,asterlinetrading.com,Asterline is building automated systems to trade and provide liquidity on new markets.,Fintech,"Fintech, Finance, Trading",,New York City,NY,US,,,,,0,yc,,,,,
-c_fe0f9e5f102f,SPITA Labs,spitalabs.com,"Robots and servers need more power and data every year, and both still get it through tangles of cables and custom PCBs. A typical robot is a pile of boards wired together by hand, and every design change means waiting on a new board. SPITA is building networking for power. SPARC is a backplane with plug-in cards: drop in a chip or module, and software sets whether each pin carries power or data. Nothing needs rewiring or a new PCB. Once the design works, we export the schematic for production. We're starting with robotics teams, who can test new designs without spinning a board. Next is the server rack, where the same approach replaces today's cable-heavy backplanes.",Industrials,"Developer Tools, Hardware, Robotics, Aerospace",,,,,,,,,0,yc,,,,,
+c_98b441d3622a,Asterline,asterlinetrading.com,"Asterline develops AI systems for autonomous quantitative research. We equip agents with extensive data, computational resources, and specialized infrastructure to discover and exploit market inefficiencies.",Fintech,"Fintech, Trading, AI",,New York City,NY,US,,,,,0,yc,,,,,
+c_fe0f9e5f102f,SPITA Labs,spitalabs.com,"Robots and servers need more power and data every year, and both still get it through tangles of cables and custom PCBs. A typical robot is a pile of boards wired together by hand, and every design change means waiting on a new board. SPITA is building networking for power. SPARC is a backplane with plug-in cards: drop in a chip or module, and software sets whether each pin carries power or data. Nothing needs rewiring or a new PCB. Once the design works, we export the schematic for production. We're starting with robotics teams, who can test new designs without spinning a board. Next is the server rack, where the same approach replaces today's cable-heavy backplanes.",Industrials,"Hard Tech, Hardware, Robotics, Electronics",,,,,,,,,0,yc,,,,,
 c_066d14710725,Repovive,repovive.com,"We currently collaborate with AI labs to improve models’ performance in formal verification. We have a $250k pilot with a top-5 frontier lab and have closed $100k in contracts with two neo-labs.
 
 Our team includes Olympiad medalists, former members of frontier labs, PhDs, and former Google engineers. We’ve published papers at leading AI conferences, including NeurIPS, ICLR, and IJCAI.
@@ -153,7 +139,9 @@ c_a5f25a6d705c,Render,tryrender.ai,"Render is an AI CMO that runs a company's en
 
 We're at $2M ARR, growing 50% month over month, with 1,200+ paying businesses.
 
-Owners tell Render what they sell and set a budget. Render decides where to advertise, makes the ads, and keeps moving the money to whatever brings in customers, across Meta, Google, YouTube ads, direct mail, TV, etc. Most businesses can't afford a marketing team, and agencies charge thousands a month to run just one or two channels. Render runs all of them for a fraction of the price.",B2B,"B2B, Marketing, Advertising, AI",,San Francisco,CA,US,,,,,0,yc,,,,,
+Owners tell Render what they sell and set a budget. Render decides where to advertise, makes the ads, and keeps moving the money to whatever brings in customers, across Meta, Google, YouTube ads, direct mail, TV, etc. Most businesses can't afford a marketing team, and agencies charge thousands a month to run just one or two channels. Render runs all of them for a fraction of the price.
+
+We've already raised $2M+ from YC, Z Fellows, LeapYear, and others.",B2B,"B2B, Marketing, Advertising, AI",,San Francisco,CA,US,,,,,0,yc,,,,,
 c_03530decdde5,Orikata Bio PBC,orikata.ai,"A new agent, tool, or generative model alone doesn’t solve the whole problem for most research questions. Someone still has to assemble the data, work out which methods to use and get the tools and datasets working together. We’re building Noto, a multiplayer discovery workbench for human and agentic scientists, to bring everyone's favorite frontier models, agents, tools, and scientific models into one shared workspace, so that you can focus on making your next discovery, rather than wrestling with your Python environment or finding GPUs.
 
 Plan an experiment, work with its generated data, run an analysis or model, maybe even train a new model, and keep the results in the notebook. We designed Noto so that the inputs, code, methods and results stay connected across local and hosted compute. Both people and agents need to see how a result was produced and build on it. Biology is where we’re starting, with the workbench being built for more general research across many scientific disciplines.
@@ -231,7 +219,7 @@ c_6da16001d1ac,Ample Computer,ample.computer,"Vibecoding has made creating softw
 Add Ample to Claude or ChatGPT, tell your agent to ""deploy on Ample"", and get a live URL in seconds. Ample reads your codebase, works out what infrastructure it needs, and sets up compute, database, storage, CDN, domain and email, with payments, text and analytics next. We then monitor, patch and scale your app so you never have to migrate it.
 
 Ravi and Ishan led product and infrastructure engineering for the Shopify App Store, a platform of 25,000 apps used by 5 million merchants and processing $1B in GMV a year. We're doing for software what Shopify did for e-commerce, so that anyone with a computer or even a phone can deploy, share and sell ambitious software from any AI platform.",B2B,"B2B, Cloud Computing, Infrastructure, AI",,San Francisco,CA,US,,,,,0,yc,,,,,
-c_9154637cbf94,DataNode,datanodelabs.com,"DataNode is building the quantitative foundation model for commodity markets. Trained on simulations of every step of the physical market, it captures how real-world events move prices, so we can assess risk on clients' positions in real time, forecast the impact, and design on-demand hedges for each exposure.",Fintech,"Machine Learning, Analytics, Investments",,,,,,,,,0,yc,,,,,
+c_9154637cbf94,DataNode,datanodelabs.com,"DataNode is building the quantitative foundation model for commodity markets. Trained on simulations of every step of the physical market, it captures how real-world events move prices, so we can assess risk on clients' positions in real time, forecast the impact, and design on-demand hedges for each exposure.",Fintech,"Machine Learning, Analytics, Investments",,London,England,United Kingdom,,,,,0,yc,,,,,
 c_5ac1962348ae,Summer Engine,summerengine.com,"Summer is where people and agents make, play and sell games. It's like Roblox and Unreal Engine, but made to let agents handle the busy work so you can focus on all the fun.",Consumer,"Gaming, AI",,San Francisco,CA,US,,,,,0,yc,,,,,
 c_17a1120da4fd,Mendelia,mendelia.com,AI-powered back office employees for surgical practices,Healthcare,"Healthcare, Healthcare IT",,New York City,NY,US,,,,,0,yc,,,,,
 c_9c2cb21e9048,SE3 Labs,se3labs.ai,"We build real-world RL environments for robots. Starting with tasks from industry partners, we test policies on real robots and identify where they fail. We use those failures to decide what data to collect and curate for the next policy update.
@@ -340,7 +328,7 @@ Today's music models can make catchy tracks, but you can't steer them. Ask for "
 
 We measured Taan on prompt adherence and instruction success. And against every leading model we tested, Taan was at least 4x better.  
 
-We work with teams building video agents, ad and creative tools, micro-dramas and games. We're musicians and ML researchers. Adithya (CEO) comes from eight generations of Indian classical musicians, tours as a metal guitarist, has done music ML research since 2023, and has filed two patents on music generation architectures. Devansh (CTO) did signal-processing research at IIT Kanpur and was previously an ML engineer at American Express.",B2B,Generative AI,,San Francisco,CA,US,,,,,0,yc,,,,,
+We work with teams building video agents, ad and creative tools, micro-dramas and games. We're musicians and ML researchers. Adithya (CEO) comes from eight generations of Indian classical musicians, tours as a metal guitarist, has done music ML research since 2023, and has filed two patents on music generation architectures. Devansh (CTO) did signal-processing research at IIT Kanpur and was previously an ML engineer at American Express.",B2B,"Generative AI, Music, Infrastructure",,San Francisco,CA,US,,,,,0,yc,,,,,
 c_753f8a438513,Proto,prototypes.fun,"Coding agents have given engineers superpowers, but nothing has done the same for design yet. Canvas-based design tools don't let designers move fast enough, so 76% of designers now get frustrated trying to use coding agents for design.  It has all the building capabilities of Claude Code, but made for design, with design first tooling like Midjourney’s rapid idea exploration, and Figma’s first class sharing. ",B2B,"Design, Design Tools, AI",,San Francisco,CA,US,,,,,0,yc,,,,,
 c_99bafd661f61,Colony,colony.tech,Long-range drone network for world data collection ,Industrials,"Drones, Aerospace",,Waterloo,ON,Non-US,,,,,0,yc,,,,,
 c_876a045e03b6,Bayworks,bayworks.app,"We use smart glasses to capture how an expert technician repairs cars and turn that into context for robots to do the same repairs.
@@ -354,7 +342,7 @@ c_886db094a48e,ernd,ernd.ai,"ernd is the credit card for AI companies. We give 4
 
 We combine experience in quant finance at Bridgewater and IMC, payments at Ripple, financial AI at Farsight, and founding an investment fund focused on distressed industrial acquisitions. We're also credit card nerds, with at least five cards each that we rotate to maximize points!",Fintech,"Fintech, AI",,San Francisco,CA,US,,,,,0,yc,,,,,
 c_fcd03abe407a,Nuum Robotics,nuumrobotics.com,Snake-like robots for maintenance inside machinery.,Industrials,"Robotics, Energy, Aerospace, Automation",,Waterloo,ON,Non-US,,,,,0,yc,,,,,
-c_dc01a8f16d14,Biomes,biomes.co,Deploying AI,B2B,AI,,San Francisco,CA,US,,,,,0,yc,,,,,
+c_dc01a8f16d14,Biomes,biomes.co,Deploying AI & Monetizing Data,B2B,AI,,San Francisco,CA,US,,,,,0,yc,,,,,
 c_b30f86b935f4,HillStar,hillstar.ai,"HillStar helps utilities buy power. Electricity demand is surging, and regulated utilities are still mostly responsible for meeting it. Each power solicitation is a multi-decade, billion-dollar decision that takes years, involves 50+ people, and forces hard trade-offs across regulation, permitting, engineering, and economics. HillStar runs that process. In January, we're launching a 2 GW solicitation for a top-five U.S. utility, open to hundreds of power developers.",Industrials,"Energy, AI",,San Francisco,CA,US,,,,,0,yc,,,,,
 c_0f4247455b9d,RouterPlus,routerplus.com,"RouterPlus is a marketplace for AI inference. We find the right AI model for a team's product, then get it served at the team's scale, at the best price.
 
@@ -436,7 +424,7 @@ Our AI-empowered bioinformatics model reached 91% sensitivity at 95% specificity
 We estimate a $4 billion annual US screening opportunity at one $200 test a year for 20 million dogs in higher-income households. By following the same dogs through diagnosis and treatment, we’re building a dataset to learn which changes in blood predict relapse in cancers that dogs and people share.
 
 Our mission is to make pet cancer curable.",Healthcare,"Anti-Aging, Diagnostics, Biotechnology",,Oxford,England,United Kingdom,,,,,0,yc,,,,,
-c_d3664e5fe6d6,Nitroduck,nitroduck.tech,"Nitroduck designs colors, flavors, and disease resistance into fruits and veggies by CRISPR delivered through pollen, which works for all crops and fits how breeders work. ",Industrials,"CRISPR, Marketing, Sustainable Agriculture, Biotechnology",,Brno,South Moravian Region,Czechia,,,,,0,yc,,,,,
+c_d3664e5fe6d6,Nitroduck,nitroduck.tech,"Nitroduck designs colors, flavors, and disease resistance into fruits and veggies by CRISPR delivered through pollen, which works for all crops and fits how breeders work. ",Industrials,"CRISPR, Marketing, Sustainable Agriculture, Biotechnology",,San Francisco,CA,US,,,,,0,yc,,,,,
 c_921a68323392,Topos,toposlab.com,"We're an applied AI lab founded by two Harvard math dropouts, building agent swarms to achieve the next frontier of intelligence. ",B2B,"Swarm AI, AI",,San Francisco,CA,US,,,,,0,yc,,,,,
 c_20bff50ac954,Liquid Energy,liquidenergy.world,"Liquid Energy delivers the most scalable and cost effective inference. Our compute is hosted in our proprietary data center modules that we call NanoDC - the Nano Data Center. 
 
@@ -461,7 +449,7 @@ A monitoring center's video alarm queue is managed by operators who are flooded 
 When you call an airline and get placed on hold for a long time only for an offshore operator to tell you he can't solve your problems, this is the security equivalent. 
 
 We've built the world's most advanced monitoring center run by AI agents identify threatening behavior and context before escalating to our highly trained professional operators to dispatch guards and police. 
-",B2B,"Machine Learning, Computer Vision, AI",,San Francisco,CA,US,,,,,0,yc,,,,,
+",B2B,"Machine Learning, Computer Vision, AI",,Los Angeles,CA,US,,,,,0,yc,,,,,
 c_0b126a53b3ef,Telamont,telamont.com,"Construction projects lose money in the gap between what the documents say and what gets built. One missed discrepancy between the specs, drawings, geotechnical study and code can become a seven-figure claim eighteen months later.
 
 Telamont catches contractual, technical and code-compliance risks in construction documents and gives teams the system to act on them before they become costly rework or disputes.
@@ -610,9 +598,10 @@ c_5175f89e67b2,Tilo,tilo.so,"Tilo gives AI agents one shared computer. Today eve
 Tilo is a Linux-based operating system built for agents as users. Every app exports typed actions that agents call over MCP while people use the same actions as buttons, on the same live state. Many agents work in one workspace at once and read each other's work instead of messaging about it. Every change is attributed and can be undone, and irreversible actions need permission. Because state and interface are separate, agents can generate an app's entire UI on demand.
 
 On the same multi-app task with the same model, agents on Tilo were about 29× cheaper and 90× faster than computer use, which failed. A small model on Tilo did it for about 1/10,000 of the frontier model's cost. In our scale test, 50 agents worked in one shared workspace on a single laptop, at about 60 MB of memory per agent. Tilo runs headless, in our cloud, or as a desktop, and you can open any workspace from the browser.",B2B,"Developer Tools, Open Source, Infrastructure, AI",,San Francisco,CA,US,,,,,0,yc,,,,,
-c_a19c5e6d2162,Altair Health,altair-health.com,"Altair turns independent practices into AI-native clinics: doctors see patients, Altair OS runs the rest, and we get paid 20% of every dollar each clinic brings in.
+c_a19c5e6d2162,Altair Health,altair-health.com,"Altair turns independent practices into AI-native clinics: doctors see patients, Altair OS runs the rest.
 
-We started where most clinics lose: getting paid by insurers. We launched our billing engine in September at 5% of what we collect and went from $0 to $750K ARR in two months.
+We started where most clinics lose: getting paid by insurers. We launched our billing engine in September and went from $0 to $750K ARR in two months.
+
 Our first clinic recovered $60K in two weeks and went from collecting 85% to 98% within a month.
 
 Our AI-native EHR goes live in Q1 2027 and brings the front desk and clinical workflows with it. 
@@ -625,7 +614,7 @@ We launched four weeks ago and reached $9,450 MRR, doubling every week. One cust
 Other CI providers sell a static machine, Graphide intelligently splits, routes, and caches tests in order to get speedups a static runner cannot. Across twelve open source benchmarks published on graphide.com, jobs ran 10× to 45× faster than GitHub.
 
 Coding agents write the code now. Graphide builds the infrastructure that verifies it.",B2B,"AIOps, Developer Tools, B2B, DevOps, Infrastructure",,San Francisco,CA,US,,,,,0,yc,,,,,
-c_7ee417351065,Godpack,godpack.com,Internet money.,Consumer,Consumer,,New York City,NY,US,,,,,0,yc,,,,,
+c_7ee417351065,Godpack,godpack.com,Gamified shopping,Consumer,Consumer,,San Francisco,CA,US,,,,,0,yc,,,,,
 c_dcf81189d078,Caveman,caveman.so,"Caveman is the cheapest place to build and run AI agents. It observes real agent workloads, finds cost and performance inefficiencies, tests improvements, and safely deploys the ones that work.",B2B,"Developer Tools, Open Source, Infrastructure, AI",,Amsterdam,NH,US,,,,,0,yc,,,,,
 c_a0de3d47dbf1,Sutrix,sutrix.ai,"Sutrix is the data infrastructure helping healthcare providers prepare clinical data. We’ve reached $23k MRR within 2 months helping research teams continuously prepare patient data for their studies. Now, we are extending that software to help providers turn their own records into longitudinal datasets capturing patient journeys, treatment decisions, and outcomes so they can monetize them to AI labs. We’re brothers from Georgia Tech who built HSS’s injury surveillance system (700+ teams), with experience in clinical research at Emory and engineering at Amazon.",Healthcare,"Healthcare, Healthcare IT",,San Francisco,CA,US,,,,,0,yc,,,,,
 c_87706a29f7f7,Polemos Industries,polemosindustries.com,"Precision strike is rationed. Forces see more targets than they can afford to hit.
@@ -683,7 +672,7 @@ c_a9b39d957824,Munito AI,munito.ai,"Munito AI is the open-model AI cloud for Eur
 Its API lets users choose their models and keep inference and storage in the EU. We started with inference, on a stack designed to improve itself, and we now add the foundation of an agent cloud: cloud computers, persistent state and documents.
 Our goal is to power agentic applications in critical industries, from the office to the factory floor, on our cloud or on-premises.
 
-Founded by the former inference lead at Mistral AI, Munito AI is built on one belief: open and independent intelligence, both models and inference, is key to economic growth and prosperity.",B2B,"Enterprise, Infrastructure, AI",,Paris,Île-de-France,France; Remote,,,,,0,yc,,,,,
+Founded by the former inference lead at Mistral AI, Munito AI is built on one belief: open and independent intelligence, both models and inference, is key to economic growth and prosperity.",B2B,"Enterprise, Infrastructure, AI",,San Francisco,CA,US,,,,,0,yc,,,,,
 c_4b95cd188985,Composal,composal.com,"Composal gives engineering teams always-on agents that work in the cloud, each with its own computer, Slack handle and memory. 
 
 An engineer gives one a standing order, like “watch production, fix new errors, get the fix reviewed by @reviewbot and ship it” and it keeps going after the laptop closes. 
@@ -719,7 +708,7 @@ Customers get a real read on how their brain is performing and what to do about 
 The wellness product pays for the data, and that data helps reduce the false positives and false negatives of the diagnostic test. If we catch Alzheimer's early enough, some people will never live long enough to see the symptoms.",Healthcare,"Hard Tech, Hardware, Machine Learning, B2B, Healthcare",,San Francisco,CA,US,,,,,0,yc,,,,,
 c_e6f724d857d0,Acyclic Labs,acyclic.dev,"We’re building the foundations of agent swarms that can materially accelerate all work: benchmarks to measure model capabilities, models trained to coordinate thousands of agents, RL environments to improve them, and infrastructure that can put a datacenter’s worth of compute behind a single conversation within seconds.
 
-Both founders graduated top 10% from Cambridge. Ram is a published ML researcher and Varun worked at the frontier of parallel programming languages and shipped enterprise multi-agent systems at Palantir and Tracelight. We realised that agents were good enough to solve most use cases. So why couldn’t we run thousands of them at once and finish hours of work in minutes?",B2B,"Swarm AI, Open Source, Data Engineering, Infrastructure, AI",,London,England,United Kingdom,,,,,0,yc,,,,,
+Both founders graduated top 10% from Cambridge. Ram is a published ML researcher and Varun worked at the frontier of parallel programming languages and shipped enterprise multi-agent systems at Palantir and Tracelight. We realised that agents were good enough to solve most use cases. So why couldn’t we run thousands of them at once and finish hours of work in minutes?",B2B,"Swarm AI, Open Source, Data Engineering, Infrastructure, AI",,San Francisco,CA,US,,,,,0,yc,,,,,
 c_d73838be27e6,Latent,runlatent.ai,"Latent automates post-training for LLMs. It reads signals inside a model as it works and labels every answer and agent step in milliseconds, so teams improve their models on their own production traffic instead of paying for human labeling.
 
 The same signal works in real time. Latent lets an output through, holds it, re-asks a stronger model, or sends it to review with the reason attached. Reading the model is over 41,000x cheaper than running an LLM judge on agentic tasks, so it can check everything. One voice AI company using Latent finds 98% of its agent’s failures by reviewing only the riskiest 43% of answers, and in testing Latent stopped 99% of rule-breaking agents five steps before they acted, against 69% for a frontier LLM judge.
@@ -754,17 +743,17 @@ c_efc78d5c2583,Ascenix,ascenix.co,"Ascenix is building one custom interface for 
 
 Living in a retirement home convinced us that the best way to improve residents' lives is to improve the systems staff rely on. As the older population grows, care teams need more time and resources. Repetitive reporting, missed reimbursement, and compliance problems take those away. Disconnected products that solve each of these individually add costs and leave staff moving information between systems.
 
-Our building blocks gather information from EHRs like PointClickCare and other sources, process it, apply rules, and produce reports, tasks, or emails. Incident reporting and reimbursement reviews usually come from two separate vendors. Ascenix builds both from the same blocks, in one interface, so data isn't stuck in silos. Homes start with their biggest bottleneck and add workflows as priorities change.",Healthcare,"Digital Health, Healthcare IT",,Toronto,ON,Non-US,,,,,0,yc,,,,,
+Our building blocks gather information from EHRs like PointClickCare and other sources, process it, apply rules, and produce reports, tasks, or emails. Incident reporting and reimbursement reviews usually come from two separate vendors. Ascenix builds both from the same blocks, in one interface, so data isn't stuck in silos. Homes start with their biggest bottleneck and add workflows as priorities change.",Healthcare,"Digital Health, Healthcare IT",,San Francisco,CA,US,,,,,0,yc,,,,,
 c_4db829bda901,EveryApp,everyapp.com,"EveryApp is building open source alternatives to every SaaS. Our first product, OpenSEO has 29k Github Stars and thousands of customers.",B2B,"Developer Tools, Open Source, Marketing",,,,,,,,,0,yc,,,,,
 c_d204707519ac,Voyager,voyager.so,"Most AI tools are built for coding. Voyager is designed to get the best creative results from models like Opus, Astra and DeepSeek.
 
 It comes bundled with free motion graphics, music and video editing tools - or, it can drive Blender, DaVinci Resolve, After Effects, Ableton and 100+ others.
 
 From the team behind Moda (moda.app, 100k+ users).",B2B,"Design, Video, Marketing",,New York City,NY,US,,,,,0,yc,,,,,
-c_a3c627a0bba9,Archangel Health,archangelhealth.ai,"Archangel Health builds the infrastructure to post-train and evaluate medical AI: RL environments inside real de-identified EHRs, physician-verified training data, and benchmarks that test clinical reasoning on hard cases. Frontier labs and medical AI companies use it today, and we're now moving toward post-training open-source models for health systems on their own data and their own physicians' judgment",Healthcare,Health Tech,,San Francisco,CA,US,,,,,0,yc,,,,,
+c_a3c627a0bba9,Archangel Health,archangelhealth.ai,"Archangel Health builds the infrastructure to post-train and evaluate medical AI: RL environments inside real de-identified EHRs, physician-verified training data, and benchmarks that test clinical reasoning on hard cases. Frontier labs and medical AI companies use it today, and we're now moving toward post-training open-source models for health systems on their own data and their own physicians' judgment",Healthcare,"Machine Learning, Reinforcement Learning, Health Tech, Healthcare, Data Labeling",,San Francisco,CA,US,,,,,0,yc,,,,,
 c_69c7b4990d1d,CONUS,conus-med.com,"CONUS structures fragmented medical device information for surgeons. We combine manufacturer documentation, hospital protocols and medical research in one place, giving surgeons and MedTech teams reliable answers across products and procedures through search and source-backed AI.
 
-We already work with 25 leading manufacturers including Johnson & Johnson, Stryker and Zimmer Biomet, and since launching six months ago we’re already being used in 86 hospitals, with 37 fully ramped.
+We already work with 25 leading manufacturers including Johnson & Johnson, Stryker and Zimmer Biomet, and since launching six months ago we’re already being used in 87 hospitals, with 39 fully ramped.
 
 Long term, hospitals will use CONUS to source and order surgical devices across manufacturers.",Healthcare,"Healthcare, AI",,Cologne,NRW,Germany,,,,,0,yc,,,,,
 c_ebc366a73aea,Boxes.dev,boxes.dev,"Close your laptop again. Run Claude Code and Codex on unlimited parallel cloud computers from your laptop, phone, and terminal. Bring your own subscription, start agents from Slack and Linear, and manage an agent swarm by letting your agents coordinate their work.",B2B,"Developer Tools, B2B, AI",,San Francisco,CA,US,,,,,0,yc,,,,,
@@ -834,17 +823,13 @@ We test for falls, unsafe contact, and unsafe actions under conditions robots wi
 Our four founders include three PhD researchers, two of whom specialize in robotics. The team brings experience from Sony and NASA JPL and has won two RoboCup@Home championships.
 
 Our goal is to make independent safety testing the standard for deploying robots around people.",Industrials,"Deep Learning, Hard Tech, Hardware, Robotic Process Automation, Robotics",,San Francisco,CA,US,,,,,0,yc,,,,,
-c_f7a12005e856,TrueMile,truemile.ai,"TrueMile is an AI-native trucking company. AI agents fill the weekly schedule with the most profitable jobs and run the back-office. Small fleets and owner-operators who lease on with us earn 30% more in profit.
-  
-Small fleets can't win contracts from shippers, so they book one load at a time through brokers. That's the trap: a well-paying load today can leave a truck stuck where the next loads pay less. We plan the most profitable week across multiple markets, and our agents negotiate with dozens of brokers at once to book it.
-  
-In the last 6 weeks, our AI booked $114,000 of freight revenue on our first 3 trucks. Each truck earns 40% more revenue, and managing a truck takes 40 minutes a week instead of 7 hours.
-  
-Trucking has always grown by hiring people. We grow with agents. Today they coordinate human drivers; next, autonomous trucks.
+c_f7a12005e856,TrueMile,truemile.ai,"TrueMile is a free AI assistant for small trucking companies and independent truckers. 
 
-Founder / CEO Harpreet is a data scientist who has generated over $7.2M in freight revenue. 
+Truckers spend hours going back and forth with brokers: booking the next job, sending trip updates and submitting delivery paperwork.
 
-For owner-operators and freight partnerships: harpreet@truemile.ai",B2B,"AIOps, Machine Learning, Logistics, Data Science",,San Francisco,CA,US,,,,,0,yc,,,,,
+Our agents handle all of it. They search the entire market for the best-paying jobs, call and email brokers at the same time, and stay on every trip until it's delivered. 
+
+For truckers and freight partnerships: harpreet@truemile.ai",B2B,"AIOps, Machine Learning, Logistics, Data Science",,San Francisco,CA,US,,,,,0,yc,,,,,
 c_661c91c54121,Grep AI,grep.ai,"Grep AI is the fastest way to create, optimize, and deploy agents for tedious, complex operational work that slows down your business. Our self-improving agents learn from every run, making them smarter and cheaper as you scale. IG.com a global retail brokerage used our agents to review compliance alerts and now 80% of their customers onboad without manual intervention, doubling first trades and propelling them to a FTSE 100 company. 
 
 Customers including Airwallex, Worldpay, Citizens Bank, FV Bank and Shopmonkey have used our agents to automate over 250,000 of operational work across compliance, onboarding, underwriting, corporate due diligence, document verification, merchant categorization, market and competitive research, rev ops and much more.
@@ -878,7 +863,7 @@ Faraday is a self-improving platform that take on this operational work. It conn
 
 Continuous learning turns each company’s expertise into a compounding asset. Completed work, corrections, and employee feedback improve the agents, and those improvements carry into future jobs. The business preserves its knowledge while becoming more capable over time.
 
-As these agents take on more workflows, Faraday will be the shared runtime coordinating work between humans, agents, and robots across the business.",Industrials,"B2B, Manufacturing, Enterprise Software, AI, Industrial",,San Francisco,CA,US,,,,,0,yc,,,,,
+As these agents take on more workflows, Faraday will be the shared runtime coordinating work between humans, agents, and robots across the business.",Industrials,"B2B, Manufacturing, Enterprise Software, AI, Industrial",,San Francisco,CA,US,,,,,0,yc,0.0,0.0,0.0,0.0,
 c_d401a6cc67d7,Shire Intelligence,shireintelligence.com,"Shire is building the operating system for self-driving restaurants.
 
 Shire connects to restaurants' existing cameras to understand what's happening in real time. It sees what a great manager sees: guests ready to order, tables waiting to be cleared, and servers getting overwhelmed. Then it acts, directing staff, balancing workloads, and optimizing seating.
@@ -942,8 +927,6 @@ Every batch ships with a quality report, consent references and a reviewer chain
 Founded by 2x YC founders Kshitij Dixit (Zeo, YC W20) and Poorva Dixit (ex-Google Cloud AI, Uber, Atlassian), with a deep IIT network of researchers at top labs.",B2B,Data Labeling,,San Francisco,CA,US,,,,,0,yc,,,,,
 c_886a957a7357,Hickory & Company,hickory.co,We help compliance teams accomplish 10x more work with agentic workflows and a powerful harness with a knowledge-base built by BSA and compliance experts. ,B2B,"Fintech, SaaS, B2B, Compliance",,Salt Lake City,UT,US,,,,,0,yc,0.0,0.0,365.0,873.0,
 c_ad12b76b0253,Lark,larkagents.com,"Lark helps distributors run leaner inventory and automate purchasing, order entry, and sales updates. Our agents work with their existing systems to forecast demand and recommend what to reorder, how much, and when.
-
-We launched eight weeks ago and have grown from $0 to $21K MRR, growing 104% MoM.
 
 We’re building toward a complete AI-native operating system for distributors, replacing ERPs with one system for inventory, purchasing, orders, sales, and finance. Teams will tailor Lark to their own workflows, business rules, and approval limits, so they can automate operations while staying in control.",Industrials,"Warehouse Management Tech, B2B, Supply Chain, AI",,San Francisco,CA,US,,,,,0,yc,,,,,
 c_d46821c96027,Memorable,memorable.sh,reducing agent reasoning into a graph search problem,B2B,"Developer Tools, Infrastructure",,San Francisco,CA,US,,,,,0,yc,,,,,
@@ -1178,7 +1161,7 @@ c_1f8d5a9e6a66,Dream,pingdream.com,"Dream makes AI cameras that catch damage tea
 Dream cameras are simple to set up and work automatically. Each vehicle or machine that passes is photographed from every angle, identified, and reconstructed into a complete condition record. On return or intake, Dream instantly flags new dents, scrapes, and changes your team might miss, giving one source of truth for every asset's condition over time.
 
 Ryland worked at X/xAI and built aerial damage-detection vision at Vexcel Imaging. Alexander worked at AWS and trained edge-camera models deployed in the wild across Africa and India to detect poachers.",B2B,"Hardware, Machine Learning, Computer Vision, B2B, AI",,San Francisco,CA,US,,,,,0,yc,0.0,0.0,155.0,245.0,
-c_dfcf90587034,Evergrove,evergrovelabs.com,"We've built voice agents for the largest work comp managed care orgs and specialist PT networks in the country, making >500K calls annually and accelerating the speed at which they coordinate care. On average, our customers see a 40% increase in workflow completion, 10x decrease in cycle times, and >60% reduction in cost.
+c_dfcf90587034,Evergrove,evergrovelabs.com,"We've built voice agents for the largest work comp managed care orgs and specialist PT networks in the country, making >1MK calls annually and accelerating the speed at which they coordinate care. On average, our customers see a 40% increase in workflow completion, 10x decrease in cycle times, and >60% reduction in cost.
 
 We think voice agents are the starting point for solving slow and fragmented care coordination in this market. Companies that manage an injured worker's care rely on short-staffed contact centres and archaic methods of info exchange: phone, fax, and email. Every delay along the path of care leads to slower rehab of the injured worker, lower throughput for providers, and higher expense for the insurer/employer.",Healthcare,"Healthcare, Insurance, AI",,New York City,NY,US,,,,,0,yc,0.0,0.0,0.0,0.0,
 c_3aebb019e1a9,Palisade,palisade.run,"Palisade spins up a personal sales agent for every single visitor to your website. Marketplaces like trading card platforms, vintage stores, and short-term rental operators sell more when each customer works with a personal agent that remembers them.",B2B,"Marketplace, Sales, E-commerce, AI",,San Francisco,CA,US,,,,,0,yc,0.0,0.0,0.0,0.0,
@@ -1212,17 +1195,18 @@ with multiple frontier model and robotics companies, and we're scaling to
 c_c43320b29a48,Dipole Labs,dipolelabs.com,AI-controlled optical switching for AI clusters,Industrials,"Hard Tech, Semiconductors, AI",,Boston,MA,US,,,,,0,yc,0.0,0.0,0.0,0.0,
 c_e21cacb77959,TovenAI,toven.ai,"TovenAI builds a platform of AI agents that handle manual, data-intensive work for compliance teams at institutional trading firms, with six agents currently live. Our customers range from specialist firms to large global institutions, with our agents supporting multiple compliance workflows at a top-10 institutional brokerage.
 
-With prebuilt connectors to more than 30 systems—including Bloomberg, Cloud9, and NICE Actimize—firms can onboard to our platform and evaluate results using their own data in less than a week.",Fintech,"Fintech, Compliance, Regtech, AI",,San Francisco,CA,US,,,,,0,yc,0.0,0.0,0.0,0.0,
+With prebuilt connectors to more than 30 systems—including Bloomberg, Cloud9, and NICE Actimize—firms can onboard to our platform and evaluate results using their own data in less than a week.",Fintech,"Fintech, Compliance, Regtech, AI",,New York City,NY,US,,,,,0,yc,0.0,0.0,0.0,0.0,
 c_b3152a2f3d13,Shiraz AI,shiraz.ai,"We deploy robots that learn new tasks from a single human demonstration in the factory. We're starting in contract manufacturing, where lines change every week and both traditional automation and today's VLAs fall over.
 
 Our founding team has 20+ years of experience in robotics. Navid was part of the core team that productized Spot at Boston Dynamics and led manipulation projects there. Before that, he was at Rethink Robotics. Mojtaba led whole-body control and manipulation efforts at Amazon Robotics and was a Research Assistant Professor at Northwestern University.",Industrials,"Generative AI, Robotics, Manufacturing",,San Francisco,CA,US,,,,,0,yc,0.0,0.0,0.0,0.0,
 c_d641f34603d7,EdotEnv,edotenv.com,We are a B2B quant finance data and environment provider.,B2B,Fintech,,San Francisco,CA,US,,,,,0,yc,0.0,0.0,2.0,39.0,
 c_7a92b5e738b0,Hemlock,hemlock.inc,"The first pre-training scale tactile dataset for robotic AI, utilizing proprietary EMG technology.",Industrials,"Hard Tech, Hardware, Robotics",,San Francisco,CA,US,,,,,0,yc,0.0,0.0,0.0,0.0,
 c_9ed077a89d43,TryNearby,trynearby.com,"TryNearby connects local businesses with creators who live nearby. Restaurants subscribe monthly and automatically get booked visits from local creators who film, edit, and post a review to the local algorithm. This creates a steady stream of content that compounds into discovery on TikTok, Instagram, and increasingly AI search. Over 100 restaurants and thousands of creators are on the platform across Southern California, with AI agents handling matching, booking, and every creator conversation.",B2B,"Restaurant Tech, Marketing, Creator Economy, SMB",,Los Angeles,CA,US,,,,,0,yc,0.0,0.0,0.0,0.0,
-c_e1fd37eda87b,Moving Atoms,movingatoms.ai,"Our first model, Atom 1, pre-trained on the internets video, and fine tuned for physics. 
-It has been action conditioned, so you can simulate robot actions within it.
-This lets Robot Labs train their robots using GPUs instead of relying on human collected manual data that is slow and expensive.
-In unseen and hard to replicate environments, this is the only path to getting ANY training data.",Industrials,"Hard Tech, Robotics, Virtual Reality, Data Labeling, AI",,San Francisco,CA,US,,,,,0,yc,0.0,0.0,0.0,0.0,
+c_e1fd37eda87b,Moving Atoms,movingatoms.ai,"Moving Atoms turns laser scans into editable BIM with AI. Upload a point cloud from any LiDAR or SLAM scanner (E57, RCP/RCS, LAS, NavVis and more) and Atom, our AI modeller, builds a native Revit model with parametric families, plus IFC, DWG, Plant 3D and Civil 3D outputs, typically within 48 hours.
+
+You work with Atom like a human modeller: set the scope, LOD and standards, add drawings and your Revit template, and point at anything it missed. Heat maps show exactly where the model and the scan disagree.
+
+General contractors, engineering firms, scanning companies and plant owners use it for as-built models, renovations, MEP, data centres and industrial plants, replacing weeks of manual modelling.",Industrials,"Hard Tech, Robotics, Virtual Reality, Data Labeling, AI",,San Francisco,CA,US,,,,,0,yc,0.0,0.0,0.0,0.0,
 c_72de60c3c5fc,Tenor,heytenor.com,"Tenor is a full-stack infrastructure for building and running AI-native businesses. We’re not just an agent framework, we manage the entire loop from how AI executes work to how every action, decision, and business outcome is captured and learned from. Owning the full stack lets companies deploy governed AI workflows, understand what actually drives results, and continuously improve how their business operates without building the infrastructure themselves.",B2B,"B2B, Automation, AI",,San Francisco,CA,US,,,,,0,yc,0.0,0.0,0.0,0.0,
 c_6f903dd6a14c,Simulithic,simulithic.com,"AI made writing code fast. Testing it is still slow. Simulithic sends AI users through your app on every device, browser and account type your customers use, so you can ship as fast as you can code, without writing or maintaining a single test.",B2B,"Developer Tools, Infrastructure, AI",,San Francisco,CA,US,,,,,0,yc,0.0,0.0,0.0,0.0,
 c_9d294759bbe0,twentyfour26,twentyfour26.com,"At twentyfour26, we are developing standardized manufacturing cells that bring machines, tooling, workholding, and inspection under a single system. Our models are being developed to interpret CAD designs, plan machining strategies, select tooling and setups, and operate the machines.
@@ -1379,12 +1363,14 @@ If you're trying to scale agents to access all of your production services, data
 c_ca2199019d59,Atlia,atlia.com,We use AI agents to manage short-term rental properties by running operations completely autonomously. We cut traditional human management fees in half so owners take home 20% to 30% more revenue. And we operate with near-zero boots-on-the-ground so we can scale nationwide with software margins and at venture speed in a traditionally physical industry.,Real Estate and Construction,"Real Estate, Proptech, Big Data, AI",,San Francisco,CA,US,,,,,0,yc,0.0,0.0,0.0,0.0,
 c_ac58cda2a858,Ekho Labs,ekholabs.com,"Ekho predicts the wars, strikes and tariffs that break global shipping, and tells freight teams which shipments are exposed and what to do about them. Predicting escalation is what our team did for eight years before this - now we bring the same engine to logistics.",B2B,"Hard Tech, SaaS, Supply Chain, Enterprise Software, AI",,New York City,NY,US,,,,,0,yc,0.0,0.0,0.0,0.0,
 c_ef9f6949c353,GitCafe,git.cafe,We build GitHub for agents. We're rebuilding the infrastructure for the next hundred billion commits and CI jobs with hundreds of engineers already making the move.,B2B,"Developer Tools, B2B, DevOps, AI",,San Francisco,CA,US,,,,,0,yc,0.0,0.0,2.0,13.0,
-c_70194fbd975b,Tracer,tracerml.ai,"Tracer is an AI research lab building more capable and efficient AI through model coordination. We research adaptive inference, ensembling, and systems in which multiple open-source models work together to produce capabilities beyond any single model.
+c_70194fbd975b,Tracer,tracerml.ai,"Tracer is an independent AI research lab building the next generation of post-training technology.
 
-Our work spans reasoning, code, research, and agentic systems, with the goal of making advanced intelligence more accessible and economical.",B2B,"Machine Learning, Open Source, AI",,San Francisco,CA,US,,,,,0,yc,0.0,0.0,4.0,484.0,
+Our research focuses on capability transfer, knowledge distillation, and how AI models acquire new capabilities. We develop novel training methodologies, proprietary datasets, reinforcement learning environments, and model composition techniques.
+
+Our mission is to advance the science of post-training and enable the development of increasingly capable and efficient AI systems.",B2B,"Machine Learning, Open Source, AI",,San Francisco,CA,US,,,,,0,yc,0.0,0.0,4.0,484.0,
 c_e7b3aa5d8718,Lamb Labs,lamb-labs.com,"Lamb Labs is building Model Processing Units (MPUs), custom AI chips that hardcode LLM weights directly into silicon. Rather than adapting general-purpose processors to run AI models, we're rethinking how LLMs are implemented in hardware to make inference dramatically faster and more energy-efficient.
 ",B2B,"Hardware, B2B, Semiconductors, AI",,San Francisco,CA,US,,,,,0,yc,0.0,0.0,0.0,0.0,
-c_06ac8c495a55,Dock,trydock.ai,"Dock is where you hire AI agents for business. Bring an idea, and your agents turn it into a company that runs: they find the customers, do the work and keep it moving, day and night. Building a company used to mean hiring a building full of people first. With Dock, entrepreneurs can start a real business today and run it like a company of a hundred. You decide where it goes. Your agents make it happen.",B2B,"B2B, AI",,San Francisco,CA,US,,,,,0,yc,0.0,0.0,1.0,3.0,
+c_06ac8c495a55,Dock,trydock.ai,"Dock gives every team AI business agents for sales, support, finance, legal and IT. Each agent has a name, a job, its own memory and a schedule. They work in your real tools, hand work to each other and bring your people the decisions. Every person on the team can direct their own agents, and sensitive actions wait for approval. Learn more at trydock.ai/business-agents.",B2B,"B2B, AI",,San Francisco,CA,US,,,,,0,yc,0.0,0.0,1.0,3.0,
 c_624e8251586e,Decawork,decawork.ai,"An agent’s access should depend on the task it is doing. The same action can be appropriate for one task and wrong for another. Access decisions need to adapt in real time as the agent works, but companies can’t turn every business judgment into a fixed rules or have people manually approve every step.
 
 We train small, company-specific models that approve AI actions in real time. They consider the company’s policies and interests, the agent’s current task, and its past actions to decide whether each proposed action should be allowed. Access is specific to the task at hand and reassessed as the agent works.
@@ -1412,7 +1398,7 @@ On top of that graph, our enterprise layer reviews every pull request and formal
 
 The graph updates itself as the code changes and keeps context instead of forgetting it, so your whole team and their coding agents work from one shared, always-current view of the codebase instead of a thousand private threads.
 
-It runs entirely inside your perimeter, fully air-gapped on-premise or self-hosted in your own cloud, so no code or data ever leaves your environment.",B2B,"Developer Tools, Open Source",,San Francisco,CA,US,,,,,0,yc,,,,,
+It runs entirely inside your perimeter, fully air-gapped on-premise or self-hosted in your own cloud, so no code or data ever leaves your environment.",B2B,"Developer Tools, Open Source",,London,England,United Kingdom,,,,,0,yc,,,,,
 c_57f5121d9d6b,Traceforce,traceforce.ai,"AI apps such as ChatGPT and Claude have become part of everyone's daily workflow, but they introduce new security risks that traditional security tools weren't built to handle. Security teams at companies from startups to Fortune 500s, are struggling to keep up.
 
 Traceforce gives a company’s security team visibility of how AI apps are being used across company’s devices, and the ability to detect and prevent security breaches and unsafe actions as early as possible.",B2B,"SaaS, Security, Cybersecurity, Enterprise, AI",,San Francisco,CA,US,,,,,0,yc,1.0,1.0,1.0,44.0,
@@ -1548,9 +1534,9 @@ c_7f4fd637689b,Rational,rational.to,"Rational is building the first accounting f
 c_7573b6ac3521,Illume Labs,illumelabs.ai,"Illume is a 24/7 AI personal health & longevity companion that connects your wearables, blood panels, and genomic data to text you personalized and actionable insights. We pull in your health data and fuse it into one secure model. You get daily text updates on what changed, what it means, and what to do next; conversational health Q&A like ""What should I do to improve my bloodwork?""; cross-data trend detection that catches patterns individual platforms miss; and a full platform to dig deeper, explore your health data, and text your Illume agent anytime. We're 3 MIT grads & friends, with experience at Windsurf, MIT CSAIL, Eli Lilly, & the Broad Institute. ",Healthcare,"Generative AI, Health Tech, Biotech, Health & Wellness, AI",,San Francisco,CA,US,,,,,0,yc,0.0,0.0,1.0,5.0,
 c_6cc031db0256,hardware intelligence,hardwareintelligence.ai,"Hardware Intelligence makes chip design tools to cut development by months. When a chip test fails, engineers need a recording of every internal signal called a waveform - but it can take days to generate and can be 100s of GB. Our breakthrough is WaveZip, which captures waveforms 8x faster and 500x smaller. We're also building Wavelength, an agentic telemetry layer. Using specialized ML models and a longitudinal history of WaveZip files, we're able to surface proactive insights never possible before. With these and other tools across the chip design stack, we’ll own the observability layer every person and agent will need for chip design. ",B2B,"Developer Tools, Hardware, Enterprise Software, Semiconductors, AI",,San Francisco,CA,US,,,,,0,yc,0.0,0.0,0.0,0.0,
 c_cbe66aa04268,Singularity,singularityus.com,Singularity is answering humanity’s call to engineer counter-weapon systems at scale.  We build to protect people on the battlefield and at home.,Industrials,"Hardware, Manufacturing, Aerospace",,Los Angeles,CA,US,,,,,0,yc,0.0,0.0,1.0,450.0,
-c_bf8da34c864c,SubVysion,subvysion.com,"We build centimeter-accurate 3D maps of underground utilities to help construction contractors dig safer and faster. With underground intelligence, contractors can avoid dangerous utility strikes and costly project delays.",Real Estate and Construction,"Hard Tech, Computer Vision, Real Estate, Construction, Infrastructure",,San Francisco,CA,US,,,,,0,yc,,,0.0,0.0,
+c_bf8da34c864c,SubVysion,subvysion.com,"We build centimeter-accurate 3D maps of underground utilities to help construction contractors dig safer and faster. With underground intelligence, contractors can avoid dangerous utility strikes and costly project delays.",Real Estate and Construction,"Hard Tech, Computer Vision, Real Estate, Construction, Infrastructure",,Philadelphia,PA,US,,,,,0,yc,,,0.0,0.0,
 c_e66184f6572c,Ooak Data,ooakdata.com,"Ooak Data turns internal company data into a training ground where AI agents can be tested on real work.
-",B2B,"Reinforcement Learning, AI",,San Francisco,CA,US,,,,,0,yc,,,0.0,0.0,
+",B2B,"Reinforcement Learning, AI",,Paris,Île-de-France,France,,,,,0,yc,,,0.0,0.0,
 c_dd955457ca44,Fabraix,fabraix.com,"Fabraix builds state-of-the-art AI red-teaming agents that continuously detect security vulnerabilities in customer-facing AI. Our product, Nyx, has already found vulnerabilities in agents at dozens of Fortune 500 companies. 
 
 AI agents can change more often than teams can test them. A new model, prompt, tool, permission, or data source can change what an agent does, even when the application code stays the same. And AI is also increasing how much software companies produce and how often it changes. We built Nyx to automate the work required to red-team AI agents. It is multi modal by design and interacts with the target indirectly through controlled replicas of SaaS products and websites that we maintain, placing malicious payloads in webpages, documents, files, messages, and tool outputs to test how an agent behaves under different conditions.
@@ -1582,17 +1568,3 @@ We started Orchestra because we believe every company using AI should be accumul
 c_716e71df8b8f,Osseus,osseus.ai,"Osseus is building the frontier biomedical AI research lab, starting with the evaluations, reinforcement learning environments, and datasets that help AI labs train more capable, aligned, and safe models. We post-train models for medical and biological tasks, and deploy these in biotech, pharma and healthcare systems to ultimately improve patient outcomes.",B2B,"B2B, Biotech, Healthcare, Data Engineering, AI",,London,England,United Kingdom,,,,,0,yc,0.0,0.0,0.0,0.0,
 c_23daed5ee93e,Palette,palettelabs.com,"Palette builds and deploys state-of-the-art generative models for marketing, film, and physical design. Founded by MIT computer scientists and multimodal AI researchers, we're advancing how generative models create, understand, and transform media and the physical world.",B2B,"Generative AI, Video, Manufacturing, AI",,San Francisco,CA,US,,,,,0,yc,0.0,0.0,0.0,0.0,
 c_89f885d3df07,Alkera AI,alkera.ai,"Alkera is the AI platform for enterprise data teams, especially in regulated industries where trust isn't optional, with governed agents that handle data engineering, analytics, and data science across a company's entire data stack. Our agents connect to every data tool and application a company runs, from legacy to modern, trace end-to-end lineage across all of them, and operate under strict permissions with full observability into everything they touch, while automatically maintaining a shared team context that includes a knowledge base and semantic layer. Our research division backs the product and services with proprietary techniques, including training models on each company's own data, so enterprises own AI efficiently tuned to their data work.",B2B,"Developer Tools, Data Science, Data Engineering, Enterprise Software, AI",,San Francisco,CA,US,,,,,0,yc,0.0,0.0,36.0,378.0,
-c_686ca110566c,Libra Robotics,librabots.com,"Libra Robotics is building the deployment engine for robots, turning customer requirements into deployable robotic solutions - from hardware configuration to executable software. Its proprietary platform enables new robotic tasks to be deployed in days instead of months. Libra’s vision is to become the Palantir for robotics, providing the software foundation for deploying and operating intelligent robots at scale.",Industrials,"Hard Tech, Robotics, Construction, Energy, AI",,San Francisco,CA,US,,,,,0,yc,0.0,0.0,0.0,0.0,
-c_14629ddc1aaf,Skymerse,skymerse.com,"Skymerse is building one AI system for airline flight operations: from planning and monitoring in the operations center to real-time support in the cockpit. It is developing specialized aeronautical models that understand the data, constraints, and procedures behind each flight, replacing fragmented tools and manual interpretation. Notamify, its first product, already serves airline customers and thousands pilots and aviation professionals.",Industrials,"Airlines, Aerospace, AI",,San Francisco,CA,US,,,,,0,yc,0.0,0.0,1.0,1.0,
-c_360d108caeff,ProvenMetal,provenmetal.com,"ProvenMetal manufactures the fastest circuit boards in the United States.
-
-Domestic circuit board manufacturing is slow and expensive, and while reshoring is happening, the supply chain isn't there yet.
-
-We automate the bottlenecks - part procurement, DFM review, and assembly - delivering circuit boards in days instead of weeks.
-",Industrials,"Hardware, Manufacturing, Electronics",,San Francisco,CA,US,,,,,0,yc,0.0,0.0,1.0,237.0,
-c_3ad014f99a40,Earendil Robotics,earendil.io,"Earendil Robotics builds cUAS solutions for the modern warfighter, enabling effective air defence at the small-unit level. We deliver spotting, engaging, and destroying capabilities through advanced sensors, autonomous interceptors, and integrated systems.
-
-Our product lineup covers every stage of the kill chain, complemented by the Drone Warfare Academy that trains soldiers to eliminate enemy drone threats in contested environments.
-
-Backed by worldwide frontline combat experience, we equip units with combat-proven tools to counter evolving aerial threats.",Industrials,"Drones, Swarm Robotics, AR",,San Francisco,CA,US,,,,,0,yc,0.0,0.0,0.0,0.0,
-c_7fdb25ddcb62,Alloovium,alloovium.com,"Alloovium is the document intelligence layer for construction 🏗️ It reads every document and piece of data on a project (contracts, specs, drawings, compliance records, conversations), turning them into answers you can trust and actions with real value: every answer cites its exact source sentence, paperwork is checked clause by clause against the builder's own Integrated Management System, and nothing AI-drafted moves without a human sign-off, with it all compliant by default.",Real Estate and Construction,"Construction, AI",,San Francisco,CA,US,,,,,0,yc,0.0,0.0,0.0,0.0,

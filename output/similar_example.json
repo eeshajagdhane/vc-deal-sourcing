@@ -27,18 +27,18 @@
       "similarity": 0.6330000162124634
     },
     {
+      "name": "Dock",
+      "industry_primary": "B2B",
+      "website_domain": "trydock.ai",
+      "score": 44.62,
+      "similarity": 0.6269999742507935
+    },
+    {
       "name": "Atlia",
       "industry_primary": "Real Estate and Construction",
       "website_domain": "atlia.com",
       "score": 47.23,
       "similarity": 0.6200000047683716
-    },
-    {
-      "name": "Fluid",
-      "industry_primary": "B2B",
-      "website_domain": "fluid.sh",
-      "score": 45.2,
-      "similarity": 0.6179999709129333
     }
   ]
 }
