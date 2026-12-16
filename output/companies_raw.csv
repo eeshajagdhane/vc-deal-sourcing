@@ -1,5 +1,6 @@
 company_id,name,website_domain,description,industry_primary,verticals,year_founded,hq_city,hq_state,hq_country,funding_total_usd,last_round_type,last_round_size_usd,last_round_date,filing_count,source
 c_fc86b7d0dfc8,"Newport News URS Solutions, LLC",,,Other Health Care,,2026,ROUND ROCK,TX,US,84547.0,Pre-Seed,84547.0,2026-12-15,1,edgar
+c_bf591d23747c,Huaxia Shares Ltd.,,,Other Technology,,2026,San Jose,CA,US,,Seed,,2026-12-15,1,edgar
 c_c9b129d76407,Kenomic Inc.,,,Other Technology,,2026,ALCOBENDAS,U3,US,,Seed,,2026-12-15,1,edgar
 c_ef9ea1ca51e0,"Copal, Inc.",,,Manufacturing,,2026,SAN JOSE,CA,US,773000.0,Seed,773000.0,2026-12-15,1,edgar
 c_61f36c067987,"Black Market Share, Inc.",,,Other Technology,,2025,BEND,OR,US,2000000.0,Seed,2000000.0,2026-12-15,1,edgar
@@ -7,7 +8,6 @@ c_b6345bb640d6,DILEDGER LLC,,,Business Services,,2026,New York,NY,US,2000000.0,S
 c_50e6ad54bf10,"Harbor OpCo, Inc.",,,Other Technology,,2026,DOVER,DE,US,3377974.0,Early,3377974.0,2026-12-15,1,edgar
 c_df2af50f0a55,Federated Biologics Inc.,,,Biotechnology,,2026,ALEXANDRIA,C3,US,26819950.0,Later,26819950.0,2026-12-15,1,edgar
 c_629d4df3dfbb,"Better Life Health, Inc.",,,Other Health Care,,2024,DOVER,DE,US,124999982.0,Later,124999982.0,2026-12-15,1,edgar
-c_bf591d23747c,Huaxia Shares Ltd.,,,Other Technology,,2026,San Jose,CA,US,,Seed,,2026-12-15,1,edgar
 c_7f8673e60dfc,"Aseko, Inc.",,,Other Technology,,,ATLANTA,GA,US,6000000.0,Early,6000000.0,2026-12-15,1,edgar
 c_96dd356d59b0,Nevermore UK Production Ltd Liability Co,,,Other,,2026,NEW YORK,NY,US,760000.0,Seed,760000.0,2026-12-14,1,edgar
 c_8574b495486d,"Veriti Intelligence, Inc",,,Other Technology,,2026,JACKSON,MI,US,1500000.0,Seed,1500000.0,2026-12-14,1,edgar
@@ -20,8 +20,500 @@ c_09052e5400be,"Sportiv, Inc.",,,Other,,2026,NEW YORK,NY,US,4719998.0,Early,4719
 c_fd78d85bfa26,"Dimeback, Inc.",,,Other Technology,,2026,PFLUGERVILLE,TX,US,40000.0,Pre-Seed,40000.0,2026-12-14,1,edgar
 c_275cce5579a4,"Alita Technologies, Inc.",,,Other Technology,,2024,Mount Pleasant,SC,US,3500000.0,Early,3500000.0,2026-12-14,1,edgar
 c_3ebfe97cc862,"CCP Vancouver Oak Creek, LLC",,,Other,,2025,HEBER CITY,UT,US,15750000.0,Later,15750000.0,2026-12-14,1,edgar
-c_be12f5458315,ACTA Funds Master Series Resilience LLC,,,Other,,2026,CHARLESTON,SC,US,50000000.0,Later,50000000.0,2026-12-14,1,edgar
 c_6dc991c4638c,"Phoenix Kinetics Holdings, Inc.",,,Other Health Care,,2025,MEMPHIS,TN,US,15397517.0,Later,15397517.0,2026-12-14,1,edgar
+c_4587ebae1147,"Frontier Pharma, Inc.",,,Pharmaceuticals,,2023,LAKE FOREST,IL,US,19996470.0,Later,19996470.0,2026-12-07,1,edgar
+c_0e65294874d4,"MBW Technologies, LLC",,,Other Technology,,,BARRINGTON,IL,US,4000000.0,Early,4000000.0,2026-12-07,1,edgar
+c_b42b03bb7a88,Atlas Fusion Inc.,,,Other Technology,,2025,SEATTLE,WA,US,6907299.0,Early,6907299.0,2026-12-07,1,edgar
+c_b601b78f8c8f,Boozy Blocks LLC,,,Other,,2026,NEW CANAAN,CT,US,550000.0,Seed,550000.0,2026-12-07,1,edgar
+c_f2135e4b9f11,Intelligent Talking Dog LLC,,,Other,,2026,SPRINGFIELD,PA,US,3000000.0,Early,3000000.0,2026-12-07,1,edgar
+c_1b49475885ce,"Kivanti, Inc.",,,Computers,,2026,Los Altos,CA,US,1500000.0,Seed,1500000.0,2026-12-07,1,edgar
+c_60bd8b83b9f2,See ALL Partners LLC,,,Other Health Care,,2023,NASHUA,NH,US,,Seed,,2026-12-07,1,edgar
+c_bf84c2f49387,Nox Metals Inc.,,,Other Technology,,2025,FERNDALE,MI,US,41161401.0,Later,41161401.0,2026-12-07,1,edgar
+c_d08ded1e8153,"Internet Racing League, Inc.",,,Other,,2025,MIAMI,FL,US,3000000.0,Early,3000000.0,2026-12-07,1,edgar
+c_8299c87ebf90,"Sierra Madre Systems, Inc.",,,Other Technology,,2026,LOS ANGELES,CA,US,,Seed,,2026-12-07,1,edgar
+c_79636a08c819,MORETOMORROW LLC,,,Other,,2026,NEW YORK,NY,US,8500000.0,Early,8500000.0,2026-12-07,1,edgar
+c_1edbd9389190,"Thinking Schematics, Inc.",,,Other,,2026,COLORADO SPRINGS,CO,US,500000.0,Seed,500000.0,2026-12-07,1,edgar
+c_37c18a132018,Kestrel Defense Systems Inc.,,,Other Technology,,2026,VENTURA,CA,US,120000.0,Pre-Seed,120000.0,2026-12-07,1,edgar
+c_4e84e4f27946,"PulsePoint EP, LLC",,,Other Health Care,,2026,TAMPA,FL,US,150000.0,Pre-Seed,150000.0,2026-12-07,1,edgar
+c_86964d6d8b0b,Synap Biotech Inc.,,,Biotechnology,,2023,NORFOLK,VA,US,1000000.0,Seed,1000000.0,2026-12-07,1,edgar
+c_1d0222f435f4,Rhofin Inc.,,,Other Technology,,2026,WILMINGTON,DE,US,,Seed,,2026-12-07,1,edgar
+c_dce0a3354333,"ALCHEDATA AI, INC",,,Other Technology,,2024,SUNNYVALE,CA,US,5000000.0,Early,5000000.0,2026-12-07,1,edgar
+c_55b113a9b86c,"PlayerSense Systems, Inc.",,,Other Technology,,2025,ATLANTA,GA,US,1000000.0,Seed,1000000.0,2026-12-07,1,edgar
+c_79704ac0e20d,"SonarSource, Inc",,,Other Technology,,2025,AUSTIN,TX,US,,Seed,,2026-12-07,1,edgar
+c_94916fe57868,"Neela Therapeutics, Inc.",,,Other Health Care,,2025,LUNENBURG,MA,US,21510000.0,Later,21510000.0,2026-12-07,1,edgar
+c_7b95db7cbcb4,Demand AI Group Inc,,,Other,,2025,GREENWOOD,CO,US,1013500.0,Seed,1013500.0,2026-12-07,1,edgar
+c_8f04ee2cba62,"Parnassus Labs, Inc.",,,Other Technology,,2022,SAN FRANCISCO,CA,US,79999730.0,Later,79999730.0,2026-12-07,1,edgar
+c_71ef457f7781,PowerBox Technology Inc.,,,Other Technology,,2024,CHAMPAIGN,IL,US,4500000.0,Early,4500000.0,2026-12-07,1,edgar
+c_beb0c265489e,Superhuman Platform Inc.,,,Other Technology,,,SAN FRANCISCO,CA,US,19677836.0,Later,19677836.0,2026-12-07,1,edgar
+c_eb4293a9cf4e,"Stridar, Inc.",,,Other,,2024,DENVER,CO,US,800000.0,Seed,800000.0,2026-12-07,1,edgar
+c_4f88ed826ae9,"RapidFire AI, Inc.",,,Other Technology,,2022,Mountain View,CA,US,5006100.0,Early,5006100.0,2026-12-07,1,edgar
+c_ad3fcea2f54d,Pi Health Inc.,,,Other Technology,,2023,CAMBRIDGE,MA,US,17589593.0,Later,17589593.0,2026-12-07,1,edgar
+c_c624be87029c,"Osheru, Inc.",,,Other Health Care,,2021,BEND,OR,US,5000000.0,Early,5000000.0,2026-12-07,1,edgar
+c_b277075df864,"Method Security, Inc.",,,Other Technology,,2023,NEW YORK,NY,US,5499999.0,Early,5499999.0,2026-12-07,1,edgar
+c_9e0c4355091a,"Prosper Tech, Inc.",,,Other Technology,,2023,NEW YORK,NY,US,33302500.0,Later,33302500.0,2026-12-07,1,edgar
+c_7bd2cf67cb69,"Birdstop, Inc.",,,Other Technology,,,DETROIT,MI,US,4750000.0,Early,4750000.0,2026-12-07,1,edgar
+c_8e7b1373b612,"VitriVax, Inc.",,,Biotechnology,,,BOULDER,CO,US,86866987.0,Later,86866987.0,2026-12-07,1,edgar
+c_8c1a6b7f453a,"Lupl, Inc.",,,Other Technology,,,RESTON,VA,US,1250000.0,Seed,1250000.0,2026-12-07,1,edgar
+c_2915007153e0,"Pleural Dynamics, Inc.",,,Biotechnology,,,Wayzata,MN,US,4000000.0,Early,4000000.0,2026-12-07,1,edgar
+c_3d9d76d03198,RaySecur Inc.,,,Other Technology,,,Westwood,MA,US,4000000.0,Early,4000000.0,2026-12-07,1,edgar
+c_86ca1a3a0a2b,Sky Holdco Corp,,,Other,,,NEW YORK,NY,US,2473128.0,Seed,2473128.0,2026-12-07,1,edgar
+c_9e12d51b487f,"OPEN DOORS PARTNERS, LLC",,,Other,,,WOODSIDE,CA,US,1021785.0,Seed,1021785.0,2026-12-07,1,edgar
+c_9e12d51b487f,"OPEN DOORS PARTNERS, LLC",,,Other,,,WOODSIDE,CA,US,,Seed,,2026-12-07,1,edgar
+c_3ea78cf6668d,"WORLD TREE USA, LLC",,,Other,,,Irvine,CA,US,2000000.0,Seed,2000000.0,2026-12-07,1,edgar
+c_0882f8ab7846,"Spartford, Inc.",,,Other Technology,,2025,ATLANTA,GA,US,250000.0,Pre-Seed,250000.0,2026-11-30,1,edgar
+c_4d4c1b9998e7,Storage Stache Columbia Station LLC,,,Other,,2024,COLUMBIA STATION,OH,US,2095000.0,Seed,2095000.0,2026-11-30,1,edgar
+c_59aa8d30001d,"Lawvek AI, Inc.",,,Other Technology,,2026,DOVER,DE,US,309999.0,Pre-Seed,309999.0,2026-11-30,1,edgar
+c_d608b18a3060,GrittGene Therapeutics Inc.,,,Biotechnology,,2022,PASADENA,CA,US,1000000.0,Seed,1000000.0,2026-11-30,1,edgar
+c_6e1d7c04eaa1,"SempraVita, Inc.",,,Other Technology,,2026,WALNUT CREEK,CA,US,70010.0,Pre-Seed,70010.0,2026-11-30,1,edgar
+c_6ea93b839bfe,"Trimyxs, Inc.",,,Manufacturing,,2026,DOVER,DE,US,100000.0,Pre-Seed,100000.0,2026-11-30,1,edgar
+c_f8632e392d55,"Great Many, Inc.",,,Other Health Care,,2023,NEW YORK,NY,US,7799984.0,Early,7799984.0,2026-11-30,1,edgar
+c_5368c70eae8b,"Ameritec IPS, LLC",,,Other Technology,,,IRVING,TX,US,50000000.0,Later,50000000.0,2026-11-30,1,edgar
+c_b4affe84d6ae,MetAI Technology Inc,,,Computers,,2026,Dover,DE,US,1327230.0,Seed,1327230.0,2026-11-30,1,edgar
+c_7e3f71a45371,"Swarm Defense Technologies, Inc.",,,Other Technology,,2026,AUBURN HILLS,MI,US,2290000.0,Seed,2290000.0,2026-11-30,1,edgar
+c_ad422f402aa5,"Intelligent Legal Solutions (ILS), Inc.",,,Other Technology,,2026,DOVER,DE,US,10999991.0,Early,10999991.0,2026-11-30,1,edgar
+c_0842cc5c6de2,"FormationQ, Inc.",,,Business Services,,2025,AUSTIN,TX,US,10000000.0,Early,10000000.0,2026-11-30,1,edgar
+c_daa444491548,Hardshell Inc,,,Other,,2025,Charlottesville,VA,US,4999996.0,Early,4999996.0,2026-11-30,1,edgar
+c_20608e406898,Garibaldi Resources Corp.,,,Other,,2022,VANCOUVER,A1,US,47736.0,Pre-Seed,47736.0,2026-11-30,1,edgar
+c_77792cc89078,"Ankored, Inc.",,,Other Technology,,,BOSTON,MA,US,1500000.0,Seed,1500000.0,2026-11-30,1,edgar
+c_49d1c0c44c21,Emporia Learning Inc.,,,Other,,,AUSTIN,TX,US,12000000.0,Early,12000000.0,2026-11-30,1,edgar
+c_176a05e47a20,Canter Resources Corp.,,,Other,,,VANCOUVER,A1,US,3910.0,Pre-Seed,3910.0,2026-11-30,1,edgar
+c_c9eddcba90e4,Eighty Twenty One Inc.,,,Other Technology,,,Geneva,IL,US,,Seed,,2026-11-30,1,edgar
+c_06100189baaf,"Sense Diagnostics, Inc.",,,Biotechnology,,,West Chester,OH,US,3500000.0,Early,3500000.0,2026-11-30,1,edgar
+c_a07d42bcccdc,"Reprise Biomedical, Inc.",,,Other Health Care,,,Plymouth,MN,US,5000000.0,Early,5000000.0,2026-11-30,1,edgar
+c_a8b5adf705ee,"EarthOptics, Inc.",,,Other Technology,,,MINNEAPOLIS,MN,US,3000000.0,Early,3000000.0,2026-11-30,1,edgar
+c_ab5443ea6b48,"Glucose Health, Inc.",,,Other Health Care,,,BENTONVILLE,AR,US,500000.0,Seed,500000.0,2026-11-30,1,edgar
+c_744f17c14230,"Public Impact Partners, LLC",,,Business Services,,2026,SACRAMENTO,CA,US,150000.0,Pre-Seed,150000.0,2026-11-27,1,edgar
+c_e41f748c0d63,"Lymphatix, Inc.",,,Other Health Care,,2025,SEATTLE,WA,US,150000.0,Pre-Seed,150000.0,2026-11-27,1,edgar
+c_23c994f4a2a4,"SeatMate Social, Inc.",,,Other Technology,,2026,NEW YORK,NY,US,,Seed,,2026-11-27,1,edgar
+c_a2255a5ffb73,Bible Bricks Studios LLC,,,Other,,2026,WILMINGTON,DE,US,300000.0,Pre-Seed,300000.0,2026-11-27,1,edgar
+c_873ed712553c,RightHoldings Group Inc.,,,Other Technology,,2026,DOVER,DE,US,28500.0,Pre-Seed,28500.0,2026-11-27,1,edgar
+c_275b0a57fd60,"MAVEN APP, INC",,,Computers,,2026,NEWARK,DE,US,5000000.0,Early,5000000.0,2026-11-23,1,edgar
+c_27d89125f6a6,Baro Technologies Inc.,,,Other Technology,,2026,Edmonds,WA,US,750000.0,Seed,750000.0,2026-11-23,1,edgar
+c_49cfdd43dfad,"Aurary Lab, Inc",,,Other Technology,,2026,FREMONT,CA,US,3500000.0,Early,3500000.0,2026-11-23,1,edgar
+c_8233468f70d8,"Feedback Technologies, Inc.",,,Other Technology,,2026,MENLO PARK,CA,US,,Seed,,2026-11-23,1,edgar
+c_0c84a2a050b8,"Branchpoints, Inc.",,,Other Technology,,2025,HAVERFORD,PA,US,500000.0,Seed,500000.0,2026-11-23,1,edgar
+c_ba24fb3aa937,"Catalog Solutions, Inc.",,,Other,,2023,BORDEAUX,I0,US,1156000.0,Seed,1156000.0,2026-11-23,1,edgar
+c_b06fe965ca64,"SABER Chemical, Inc.",,,Manufacturing,,2025,AMES,IA,US,25000.0,Pre-Seed,25000.0,2026-11-23,1,edgar
+c_3791f9587a91,"Alljoined, Inc.",,,Other Technology,,2023,SAN FRANCISCO,CA,US,18745000.0,Later,18745000.0,2026-11-23,1,edgar
+c_fa376d9cc8c0,"XaTek, Inc.",,,Biotechnology,,,HUDSON,OH,US,6000000.0,Early,6000000.0,2026-11-23,1,edgar
+c_829b6975bf2f,Maine Advanced Systems Group Inc.,,,Other Technology,,2026,PORTLAND,ME,US,2000000.0,Seed,2000000.0,2026-11-23,1,edgar
+c_9ef66f4737c5,"Radish Holdings, Inc.",,,Other,,2026,NEW HOPE,PA,US,,Seed,,2026-11-23,1,edgar
+c_fba8ffb443a5,"Omniloy, Inc.",,,Other Technology,,2024,ROCHESTER,NY,US,9644987.0,Early,9644987.0,2026-11-23,1,edgar
+c_37f341795dc7,Zamorak Inc.,,,Other Technology,,2026,PHILADELPHIA,PA,US,1345000.0,Seed,1345000.0,2026-11-23,1,edgar
+c_eb2398b2a23f,InfraVana Inc,,,Other Technology,,2025,SAN FRANCISCO,CA,US,6749989.0,Early,6749989.0,2026-11-23,1,edgar
+c_9ab0824c4a02,Jingling Pockets Ltd Liability Co,,,Other,,2026,NEW YORK,NY,US,3000000.0,Early,3000000.0,2026-11-23,1,edgar
+c_1b87e4c4ba27,Onsighter LLC,,,Other Technology,,2025,SAN ANTONIO,TX,US,200000.0,Pre-Seed,200000.0,2026-11-23,1,edgar
+c_0fc2b943ef49,"CLUBHOUSE CTV, INC.",,,Other,,2026,DURHAM,NC,US,4000000.0,Early,4000000.0,2026-11-23,1,edgar
+c_0760043f4771,Fourth Day Broadway LLC,,,Other,,2026,NEW YORK,NY,US,7000000.0,Early,7000000.0,2026-11-23,1,edgar
+c_645a7507c79a,"Altido Therapeutics, Inc.",,,Other Technology,,2024,WALTHAM,MA,US,45570190.0,Later,45570190.0,2026-11-23,1,edgar
+c_e35a0b517cd9,Coral Mountain OpCo LLC,,,Other,,2026,Santa Monica,CA,US,97500000.0,Later,97500000.0,2026-11-23,1,edgar
+c_bbd069661b2f,"City Light Studios, LLC",,,Other Technology,,2026,ANNAPOLIS,MD,US,5000000.0,Early,5000000.0,2026-11-23,1,edgar
+c_cb16d175ad27,TaxAssembly LLC,,,Other Technology,,2026,WEIR,MS,US,50000.0,Pre-Seed,50000.0,2026-11-23,1,edgar
+c_f1b332fef9a1,"Yaven, Inc.",,,Other Technology,,2026,NEW YORK,NY,US,500000.0,Seed,500000.0,2026-11-23,1,edgar
+c_2f5d36e1a168,"FCRE Tech Park I, LLC",,,Other,,2026,ALPHARETTA,GA,US,100000000.0,Later,100000000.0,2026-11-23,1,edgar
+c_f2606bb755cc,"Gratwick Enterprises, Inc",,,Other Technology,,2021,SYLMAR,CA,US,250000.0,Pre-Seed,250000.0,2026-11-23,1,edgar
+c_118a16d45cd3,Deep Cogito Inc.,,,Other Technology,,2024,SAN FRANCISCO,CA,US,85999917.0,Later,85999917.0,2026-11-23,1,edgar
+c_337fe41440fc,San Lorenzo Gold Corp.,,,Other,,,CALGARY,A0,US,12604799.0,Early,12604799.0,2026-11-23,1,edgar
+c_9e58accb1c15,Kaliber Labs Inc.,,,Other Health Care,,,SAN MATEO,CA,US,4257647.0,Early,4257647.0,2026-11-23,1,edgar
+c_9e58accb1c15,Kaliber Labs Inc.,,,Other Health Care,,,SAN MATEO,CA,US,5082490.0,Early,5082490.0,2026-11-23,1,edgar
+c_9e58accb1c15,Kaliber Labs Inc.,,,Other Health Care,,,SAN MATEO,CA,US,4073903.0,Early,4073903.0,2026-11-23,1,edgar
+c_9e58accb1c15,Kaliber Labs Inc.,,,Other Health Care,,,SAN MATEO,CA,US,1845886.0,Seed,1845886.0,2026-11-23,1,edgar
+c_9e58accb1c15,Kaliber Labs Inc.,,,Other Health Care,,,SAN MATEO,CA,US,3609344.0,Early,3609344.0,2026-11-23,1,edgar
+c_9e58accb1c15,Kaliber Labs Inc.,,,Other Health Care,,,SAN MATEO,CA,US,2681696.0,Seed,2681696.0,2026-11-23,1,edgar
+c_cda4f6b702c1,"CareFlo, Inc.",,,Business Services,,2022,Casselberry,FL,US,304320.0,Pre-Seed,304320.0,2026-11-23,1,edgar
+c_bceb61a52d4f,Seaboard Assets Corp.,,,Other,,,Costa Mesa,CA,US,14999947.0,Early,14999947.0,2026-11-23,1,edgar
+c_d0db8fa647cc,Paralos Bioscience Inc.,,,Biotechnology,,2024,LOS ANGELES,CA,US,1100000.0,Seed,1100000.0,2026-11-23,1,edgar
+c_bd390cd09a53,Aerones Holdings Inc.,,,Other,,2025,SAN JOSE,CA,US,85481831.0,Later,85481831.0,2026-11-23,1,edgar
+c_3524f9c5bb24,next robot inc,,,Other Technology,,2023,CHINO HILLS,CA,US,5109178.0,Early,5109178.0,2026-11-23,1,edgar
+c_a041aa83ed1a,Climate Scale Inc.,,,Other Technology,,2024,SAN FRANCISCO,CA,US,,Seed,,2026-11-23,1,edgar
+c_abb205fb3133,Apolo Cloud Inc.,,,Other Technology,,2023,FORT LAUDERDALE,FL,US,2000000.0,Seed,2000000.0,2026-11-23,1,edgar
+c_a82956702102,FrontRace Inc.,,,Other,,2024,BOCA RATON,FL,US,5000000.0,Early,5000000.0,2026-11-23,1,edgar
+c_bb7c6e1e109e,Alabama Home & Auto LLC,,,Other,,2023,NEWTOWN SQUARE,PA,US,180000.0,Pre-Seed,180000.0,2026-11-23,1,edgar
+c_4fa6483b83ff,Dandelion Health Inc.,,,Other Health Care,,,GLEN COVE,NY,US,18402074.0,Later,18402074.0,2026-11-23,1,edgar
+c_1c6939f70b33,"Summer Street ASC, LLC",,,Other Health Care,,,STAMFORD,CT,US,194000.0,Pre-Seed,194000.0,2026-11-23,1,edgar
+c_1ee16869b198,Flo Technology Inc,,,Other Technology,,2023,LAS VEGAS,NV,US,3000000.0,Early,3000000.0,2026-11-23,1,edgar
+c_8f02552cbe03,"Strategic Product Partners, LLC",,,Other Technology,,,WEST DES MOINES,IA,US,10416666.0,Early,10416666.0,2026-11-23,1,edgar
+c_4444683819af,"Obsidian Sensors, Inc.",,,Other Technology,,,San Diego,CA,US,56366841.0,Later,56366841.0,2026-11-23,1,edgar
+c_b4cc1f354d54,"Psionic, Inc.",,,Other Technology,,,HAMPTON,VA,US,15000000.0,Later,15000000.0,2026-11-23,1,edgar
+c_097cf8696dee,Agassi Sports Entertainment Corp.,,,Other,,,LAS VEGAS,NV,US,1500000.0,Seed,1500000.0,2026-11-16,1,edgar
+c_aa62988c62af,"Keyholdr, Inc.",,,Other Technology,,2026,NEW YORK,NY,US,557500.0,Seed,557500.0,2026-11-16,1,edgar
+c_4905b7aff905,"Novo Navis, Inc.",,,Manufacturing,,2026,Sun City,AZ,US,25000000.0,Later,25000000.0,2026-11-16,1,edgar
+c_a4d8f23ee985,Statpick Staffing Corp.,,,Other Health Care,,2026,AUSTIN,TX,US,10000.0,Pre-Seed,10000.0,2026-11-16,1,edgar
+c_c415a084a6ab,Araico Corp,,,Other Technology,,2026,ASUNCION,R4,US,54218182.0,Later,54218182.0,2026-11-16,1,edgar
+c_f7c89741b873,JDI Pacific,,,Biotechnology,,2026,HALF MOON BAY,CA,US,800000.0,Seed,800000.0,2026-11-16,1,edgar
+c_68c5d11a550c,FB Technologies Inc.,,,Other Technology,,2026,LEWES,DE,US,1000000.0,Seed,1000000.0,2026-11-16,1,edgar
+c_8a615af49fd4,Home Dome Fire Protection LLC,,,Other Technology,,2025,RENO,NV,US,1500000.0,Seed,1500000.0,2026-11-16,1,edgar
+c_c9b54598e7bb,JoyWork Inc.,,,Other Technology,,2026,SAN FRANCISCO,CA,US,300000.0,Pre-Seed,300000.0,2026-11-16,1,edgar
+c_c9b54598e7bb,JoyWork Inc.,,,Other Technology,,2026,SAN FRANCISCO,CA,US,2200000.0,Seed,2200000.0,2026-11-16,1,edgar
+c_e2505057da50,"Potentiam Biosciences, Inc.",,,Biotechnology,,2024,IRVING,TX,US,,Seed,,2026-11-16,1,edgar
+c_8d0fdd7faca5,"Levering Holdings, Inc.",,,Other Technology,,2026,SAN JOSE,CA,US,16041684.0,Later,16041684.0,2026-11-16,1,edgar
+c_4ab05ea9f518,Tabi Tech Inc,,,Other Technology,,2024,MIAMI,FL,US,1000000.0,Seed,1000000.0,2026-11-16,1,edgar
+c_4ab05ea9f518,Tabi Tech Inc,,,Other Technology,,2024,MIAMI,FL,US,4911379.0,Early,4911379.0,2026-11-16,1,edgar
+c_c7439754847a,"Superfoods, Inc.",,,Other,,2021,NEW YORK,NY,US,2000000.0,Seed,2000000.0,2026-11-16,1,edgar
+c_3e2f70911284,"U RACING STABLES 2027 2YO VENTURE, LLC",,,Other,,2026,WILMINGTON,DE,US,2500000.0,Seed,2500000.0,2026-11-16,1,edgar
+c_c1775f0c214d,Perseverance Metals Inc.,,,Other,,2022,VANCOUVER,A1,US,793411.0,Seed,793411.0,2026-11-16,1,edgar
+c_8a86b2280e64,Action Intel Inc.,,,Other Technology,,2026,LOUISVILLE,KY,US,1094986.0,Seed,1094986.0,2026-11-16,1,edgar
+c_f098db1e3a95,"inHarmony Interactive Holdings, Inc.",,,Other,,2026,LAS VEGAS,NV,US,2700000.0,Seed,2700000.0,2026-11-16,1,edgar
+c_23ec9bafa6a6,Don Before Dawn LLC,,,Other,,2026,NOBLESVILLE,IN,US,1700000.0,Seed,1700000.0,2026-11-16,1,edgar
+c_1facc31cf17d,"Ponchi, LLC",,,Computers,,2025,COLUMBIA,MO,US,4132578.0,Early,4132578.0,2026-11-16,1,edgar
+c_f237f98ffda9,Linok Inc.,,,Other Technology,,2025,LAKEWOOD RANCH,FL,US,3999982.0,Early,3999982.0,2026-11-16,1,edgar
+c_61d993a614e2,Tysons Club Inc.,,,Other,,2025,Vienna,VA,US,1001300.0,Seed,1001300.0,2026-11-16,1,edgar
+c_89508bb2347c,CALLAN JMB INC.,,,Business Services,,2024,SPRING BRANCH,TX,US,3000000.0,Early,3000000.0,2026-11-16,1,edgar
+c_dce169c60b48,Pelthos Therapeutics Inc.,,,Pharmaceuticals,,,Durham,NC,US,57500000.0,Later,57500000.0,2026-11-16,1,edgar
+c_5e8a6954f07b,"Navierre Holdings, LLC",,,Other Health Care,,2021,MONTVALE,NJ,US,200000.0,Pre-Seed,200000.0,2026-11-16,1,edgar
+c_5e8a6954f07b,"Navierre Holdings, LLC",,,Other Health Care,,2021,MONTVALE,NJ,US,2886000.0,Seed,2886000.0,2026-11-16,1,edgar
+c_5e8a6954f07b,"Navierre Holdings, LLC",,,Other Health Care,,2021,MONTVALE,NJ,US,1436200.0,Seed,1436200.0,2026-11-16,1,edgar
+c_9de309414473,"ESTAT Actuation, Inc.",,,Other Technology,,,PITTSBURGH,PA,US,8443729.0,Early,8443729.0,2026-11-16,1,edgar
+c_f7be49ea6734,"Mercury Parent Holdings, Inc.",,,Other,,2021,DRESHER,PA,US,,Seed,,2026-11-16,1,edgar
+c_f93254068d81,Graviton BioScience Corp,,,Biotechnology,,,New York,NY,US,75000000.0,Later,75000000.0,2026-11-16,1,edgar
+c_b3cf2f4f573c,Stamp Free Ltd,,,Other Technology,,,Edinburgh,X0,US,32918.0,Pre-Seed,32918.0,2026-11-16,1,edgar
+c_4f343d61a3e5,"CoapTech, Inc.",,,Biotechnology,,,BALTIMORE,MD,US,2000000.0,Seed,2000000.0,2026-11-16,1,edgar
+c_656dbbc4f4e2,Grindr Inc.,,,Other Technology,,2022,WEST HOLLYWOOD,CA,US,60000000.0,Later,60000000.0,2026-11-16,1,edgar
+c_44b2d8bb2f57,"Cellphire, Inc.",,,Biotechnology,,,ROCKVILLE,MD,US,8000000.0,Early,8000000.0,2026-11-16,1,edgar
+c_e70a074bc60f,Adze Biotechnology Inc,,,Biotechnology,,,CORAL GABLES,FL,US,11753969.0,Early,11753969.0,2026-11-16,1,edgar
+c_ef1d7703d837,"C-Motive Technologies, Inc.",,,Manufacturing,,,MIDDLETON,WI,US,6000000.0,Early,6000000.0,2026-11-16,1,edgar
+c_d31571549909,FitOn Inc.,,,Other,,,WEST HOLLYWOOD,CA,US,51941745.0,Later,51941745.0,2026-11-16,1,edgar
+c_d31571549909,FitOn Inc.,,,Other,,,WEST HOLLYWOOD,CA,US,117894517.0,Later,117894517.0,2026-11-16,1,edgar
+c_15433100f831,Peraso Inc.,,,Other Technology,,,SAN JOSE,CA,US,10000000.0,Early,10000000.0,2026-11-09,1,edgar
+c_040a4cfcd0d6,"D'LUX Storage, Inc.",,,Other,,2025,SAN JOSE,CA,US,5000002.0,Early,5000002.0,2026-11-09,1,edgar
+c_d068c8402c6b,Glowrizz Inc.,,,Manufacturing,,2025,LEWES,DE,US,90.0,Pre-Seed,90.0,2026-11-09,1,edgar
+c_d85db8d46dc4,"BetterStory, Inc.",,,Other Technology,,2026,WILMINGTON,DE,US,1000000.0,Seed,1000000.0,2026-11-09,1,edgar
+c_201c18ff36d1,Intelligent Wellness Solutions Inc.,,,Other Technology,,2024,ATLANTA,GA,US,2000000.0,Seed,2000000.0,2026-11-09,1,edgar
+c_eba3f9153258,"Talent Shares, Inc.",,,Other Technology,,2026,Dover,DE,US,500000.0,Seed,500000.0,2026-11-09,1,edgar
+c_75a21f1da534,"Glide Holdings, LLC",,,Other,,2023,OREM,UT,US,1500000.0,Seed,1500000.0,2026-11-09,1,edgar
+c_d530893df020,Flip Flow HQ Inc,,,Other Technology,,2026,Brighton,MA,US,200000.0,Pre-Seed,200000.0,2026-11-09,1,edgar
+c_e7f4c9f6d344,"IDEW, Inc.",,,Other,,2025,New York,NY,US,500000.0,Seed,500000.0,2026-11-09,1,edgar
+c_66650e879dd2,Know-It-All Movie LLC,,,Other,,2026,BROOKLYN,NY,US,150000.0,Pre-Seed,150000.0,2026-11-09,1,edgar
+c_2b94b4395f4b,CARDO Compute LLC,,,Computers,,2026,DENVER,CO,US,,Seed,,2026-11-09,1,edgar
+c_0154420ea367,GiftBetter Inc.,,,Other Technology,,2026,ST. LOUIS,MO,US,1250000.0,Seed,1250000.0,2026-11-09,1,edgar
+c_44afe89ab829,"Marble Group, Inc.",,,Other Technology,,2026,NEW YORK,NY,US,11024966.0,Early,11024966.0,2026-11-09,1,edgar
+c_1616469c8a7e,GROWING SEASON LLC,,,Other,,2024,LOUISVILLE,KY,US,2100000.0,Seed,2100000.0,2026-11-09,1,edgar
+c_fc3f2fa1c6ac,"Film Number 1, LLC",,,Other,,2025,THE WOODLANDS,TX,US,75000.0,Pre-Seed,75000.0,2026-11-09,1,edgar
+c_f6b887cc85c7,"Authentica Group, Inc.",,,Other Technology,,2026,TALLAHASSEE,FL,US,2500000.0,Seed,2500000.0,2026-11-09,1,edgar
+c_37f311201b68,"loopworks, LLC",,,Other Technology,,2025,DELRAY BEACH,FL,US,,Seed,,2026-11-09,1,edgar
+c_008a0c969363,"PIG Strong, LLC",,,Other,,2026,LIBERTY HILL,TX,US,500000.0,Seed,500000.0,2026-11-09,1,edgar
+c_d50529c485a2,"PIG Storage 1, LLC",,,Other,,2026,LIBERTY HILL,TX,US,300000.0,Pre-Seed,300000.0,2026-11-09,1,edgar
+c_a3544b36810e,Hom3 Technologies LLC,,,Other Technology,,2026,ESCONDIDO,CA,US,,Seed,,2026-11-09,1,edgar
+c_cd04cf9ed488,Ubicloud Inc.,,,Other,,2023,SAN FRANCISCO,CA,US,49649761.0,Later,49649761.0,2026-11-09,1,edgar
+c_519f2e5d8cf6,"SCREENGENI.US, INC.",,,Other Technology,,2023,WILMINGTON,DE,US,350000.0,Pre-Seed,350000.0,2026-11-09,1,edgar
+c_a8023fa7c310,"Accelerate, LLC",,,Other Technology,,2026,MILFORD,MA,US,500000.0,Seed,500000.0,2026-11-09,1,edgar
+c_35a16ec229ed,"ColoWatch, Inc. /MD/",,,Other Health Care,,2023,GAITHERSBURG,MD,US,3000000.0,Early,3000000.0,2026-11-09,1,edgar
+c_5d38be9e57fb,Oberon Technology Holdings Inc.,,,Other Technology,,2026,SANTA MONICA,CA,US,,Seed,,2026-11-09,1,edgar
+c_d7c71c0d3ff9,"RICH RISING GROUP, INC",,,Other Technology,,2026,BEVERLY HILLS,CA,US,7500000.0,Early,7500000.0,2026-11-09,1,edgar
+c_7cec0835d11f,NBO Pharma Inc.,,,Pharmaceuticals,,,BEDFORD,NY,US,7000000.0,Early,7000000.0,2026-11-09,1,edgar
+c_a755822d9ca3,Sixty North Gold Mining Ltd.,,,Other,,,SURREY,A1,US,552564.0,Seed,552564.0,2026-11-09,1,edgar
+c_c4410e3cfa97,"Hondo Group, LLC",,,Other,,2025,EUFAULA,AL,US,15055100.0,Later,15055100.0,2026-11-09,1,edgar
+c_4af7d8f62b1f,"Litewave.AI, Inc",,,Other Technology,,2024,SAN FRANCISCO,CA,US,3500000.0,Early,3500000.0,2026-11-09,1,edgar
+c_f18f6d40c9c9,"Belle Meade Spirits, LLC",,,Other,,2024,NASHVILLE,TN,US,10000000.0,Early,10000000.0,2026-11-09,1,edgar
+c_aaf0c0c5ae88,"Make It Happen Broadway, Ltd Liability Co",,,Other,,,NEW YORK,NY,US,6000000.0,Early,6000000.0,2026-11-09,1,edgar
+c_f91ecabe54d7,Bamboo Creative Solutions LLC,,,Other Technology,,2022,MIAMI,FL,US,5083201.0,Early,5083201.0,2026-11-09,1,edgar
+c_586db8b50d59,VBASE Oil Co,,,Manufacturing,,,PENDLETON,SC,US,1500000.0,Seed,1500000.0,2026-11-09,1,edgar
+c_b807e1947a48,"C2 Capital Group, Inc.",,,Other,,2024,BOCA RATON,FL,US,2500000.0,Seed,2500000.0,2026-11-09,1,edgar
+c_e9ad9e76f724,"Newton Research, Inc.",,,Other Technology,,2023,NEEDHAM,MA,US,30000000.0,Later,30000000.0,2026-11-09,1,edgar
+c_ef57f3459277,DegreeSight Inc,,,Other Technology,,,AUSTIN,TX,US,3000000.0,Early,3000000.0,2026-11-09,1,edgar
+c_a69e3c436cf5,"Eyeonix AIQ, Inc.",,,Other Technology,,,Sheridan,WY,US,,Seed,,2026-11-09,1,edgar
+c_a03d66e3bb9a,NOAH Purple Rain Ltd Liability Co,,,Other,,,NEW YORK,NY,US,9178697.0,Early,9178697.0,2026-11-09,1,edgar
+c_86ca1a3a0a2b,Sky Holdco Corp,,,Other,,,NEW YORK,NY,US,66256.0,Pre-Seed,66256.0,2026-11-09,1,edgar
+c_c9fe32e2d304,"SunFly Brands, Inc.",,,Other,,,SEATTLE,WA,US,1835350.0,Seed,1835350.0,2026-11-09,1,edgar
+c_6d0ea9b4e7f1,Zai Lab Ltd,,,Biotechnology,,,CAMBRIDGE,MA,US,249933600.0,Later,249933600.0,2026-11-09,1,edgar
+c_2b15d7f9c096,Monetary Metals & Co.,,,Other,,,SCOTTSDALE,AZ,US,40000000.0,Later,40000000.0,2026-11-09,1,edgar
+c_aba82639ed59,SAXON CAPITAL GROUP INC,,,Other,,,SCOTTSDALE,AZ,US,250000.0,Pre-Seed,250000.0,2026-11-09,1,edgar
+c_a9c75221dedb,BITTERROOT RESOURCES LTD,,,Other,,,VANCOUVER,A1,US,782040.0,Seed,782040.0,2026-11-09,1,edgar
+c_aac7829b8c1a,RABKDO LTH LLC,,,Other,,2026,BOSTON,MA,US,4000000.0,Early,4000000.0,2026-11-06,1,edgar
+c_43e7a4d48e8a,"GiftWellSoon, LLC",,,Other Health Care,,2026,DOVER,DE,US,500000.0,Seed,500000.0,2026-11-06,1,edgar
+c_c455c13d45cd,Squawker Inc,,,Other Technology,,2026,TOTNES,X0,US,85000.0,Pre-Seed,85000.0,2026-11-06,1,edgar
+c_aac6a68b1a0a,Canoe Mining Ventures Corp.,,,Other,,,TORONTO,A6,US,152980.0,Pre-Seed,152980.0,2026-11-02,1,edgar
+c_4f5eb60a0c2f,"Energetic Events, Inc.",,,Other,,2026,NEW YORK,NY,US,500050.0,Seed,500050.0,2026-11-02,1,edgar
+c_7f966c57a49f,UpLiv Technologies Inc.,,,Other Technology,,2025,MINNEAPOLIS,MN,US,250000.0,Pre-Seed,250000.0,2026-11-02,1,edgar
+c_bbe6bbfa7eb0,KNOWN HOSPITALITY GROUP LLC,,,Other,,2026,CHARLOTTE,NC,US,2250000.0,Seed,2250000.0,2026-11-02,1,edgar
+c_f48cd6798428,Blackshark.ai Inc.,,,Other Technology,,2026,GRAZ,C4,US,29945244.0,Later,29945244.0,2026-11-02,1,edgar
+c_4a707458f246,"Mru Aerospace, Inc.",,,Other Technology,,2026,NEWARK,DE,US,300000.0,Pre-Seed,300000.0,2026-11-02,1,edgar
+c_a4ab877a1633,HealthPAT Inc.,,,Other Technology,,2026,PHOENIX,AZ,US,150000.0,Pre-Seed,150000.0,2026-11-02,1,edgar
+c_5be8ca2dd382,KPK LTH LLC,,,Other,,2026,BOSTON,MA,US,5000000.0,Early,5000000.0,2026-11-02,1,edgar
+c_3b74eee8fdd3,MOTHER EARTH FATHER GOD FILM LLC,,,Other,,2026,NASHVILLE,TN,US,300000.0,Pre-Seed,300000.0,2026-11-02,1,edgar
+c_21dce5338b46,"BC Movie, LLC",,,Other,,2026,WOODLAND HILLS,CA,US,1500000.0,Seed,1500000.0,2026-11-02,1,edgar
+c_2307491e0563,Jana Education San Jose LLC,,,Other,,2026,SAN JOSE,CA,US,200000.0,Pre-Seed,200000.0,2026-11-02,1,edgar
+c_a3be2d334f94,"Sarah247, Inc.",,,Other Technology,,2026,JACKSONVILLE,FL,US,102000.0,Pre-Seed,102000.0,2026-11-02,1,edgar
+c_f06a311ccda2,EVIA Life Sciences Inc.,,,Biotechnology,,,TOKYO,M0,US,5498154.0,Early,5498154.0,2026-11-02,1,edgar
+c_5f47f0735cef,"Octex Holdings, Inc.",,,Other,,2026,BEACHWOOD,OH,US,16008000.0,Later,16008000.0,2026-11-02,1,edgar
+c_45185239dbc3,Idaptiq Trials Inc.,,,Other Technology,,2026,PRESQUE ISLE,MI,US,2790000.0,Seed,2790000.0,2026-11-02,1,edgar
+c_c50694d1f072,"LOGOSFI, Inc.",,,Other Technology,,2026,NEW YORK,NY,US,3425000.0,Early,3425000.0,2026-11-02,1,edgar
+c_7007cbf7d172,"UnityCore, Inc.",,,Business Services,,2026,ROUND ROCK,TX,US,150000.0,Pre-Seed,150000.0,2026-11-02,1,edgar
+c_300f40a02d29,T2D3 INC.,,,Other Technology,,2026,MCKINNEY,TX,US,1000000.0,Seed,1000000.0,2026-11-02,1,edgar
+c_19a7fd8cd202,Delos Meridian Corp.,,,Computers,,2026,San Antonio,TX,US,500000.0,Seed,500000.0,2026-11-02,1,edgar
+c_b668880db76b,"Aventra Defense Systems, Inc.",,,Other Technology,,2025,HERNDON,VA,US,12499977.0,Early,12499977.0,2026-11-02,1,edgar
+c_b668880db76b,"Aventra Defense Systems, Inc.",,,Other Technology,,2025,HERNDON,VA,US,3019100.0,Early,3019100.0,2026-11-02,1,edgar
+c_5653b42d6c65,MIAMI VICE 29 TERRACE LLC,,,Other,,2025,RESTON,VA,US,5000245.0,Early,5000245.0,2026-11-02,1,edgar
+c_18a04ece020c,MIAMI VICE VENUS LLC,,,Other,,2025,RESTON,VA,US,5134000.0,Early,5134000.0,2026-11-02,1,edgar
+c_b5e0da5f4a80,Queen Oberon Ltd Liability Co,,,Other,,2026,NEW YORK,NY,US,6000000.0,Early,6000000.0,2026-11-02,1,edgar
+c_01b8cbfff4ca,"Foxtrot Studios, LLC",,,Other,,2026,SHREVEPORT,LA,US,40000.0,Pre-Seed,40000.0,2026-11-02,1,edgar
+c_99b0ef89a535,Definition II-F LLC,,,Other,,2026,NEW YORK,NY,US,15150000.0,Later,15150000.0,2026-11-02,1,edgar
+c_99b0ef89a535,Definition II-F LLC,,,Other,,2026,NEW YORK,NY,US,10154100.0,Early,10154100.0,2026-11-02,1,edgar
+c_3e7bcd3b6dd6,Phytokana Ingredients Inc.,,,Other,,2024,CALGARY,A0,US,276502.0,Pre-Seed,276502.0,2026-11-02,1,edgar
+c_6d0f93567195,Zenith Frame LLC,,,Other,,2026,CELEBRATION,FL,US,1000000.0,Seed,1000000.0,2026-11-02,1,edgar
+c_9bb901da5df4,CORE X Partners LLC,,,Other,,2026,MT. LAUREL,NJ,US,162249.0,Pre-Seed,162249.0,2026-11-02,1,edgar
+c_547ef9b0e01d,A10 Systems Inc.,,,Telecommunications,,2023,LOWELL,MA,US,5032831.0,Early,5032831.0,2026-11-02,1,edgar
+c_05a9b2ca999e,"Pantera, Inc.",,,Other Health Care,,2025,HARTFORD,CT,US,4500000.0,Early,4500000.0,2026-11-02,1,edgar
+c_a995d834a183,"Taxably, Inc.",,,Other Technology,,2026,Phoenix,AZ,US,,Seed,,2026-11-02,1,edgar
+c_8a022c009bb7,"OutLens, Inc.",,,Other Technology,,2025,SAN FRANCISCO,CA,US,32000.0,Pre-Seed,32000.0,2026-11-02,1,edgar
+c_318885109041,Definition II-A LLC,,,Other,,2025,NEW YORK,NY,US,19500000.0,Later,19500000.0,2026-11-02,1,edgar
+c_10659c27dc86,WELLINGTON CLUB LLC,,,Other,,2023,WELLINGTON,FL,US,20000000.0,Later,20000000.0,2026-11-02,1,edgar
+c_ae04fb776cfb,Psympl Inc.,,,Other Technology,,2024,Covington,KY,US,750000.0,Seed,750000.0,2026-11-02,1,edgar
+c_fba85bbd353f,King Global Critical Minerals Inc.,,,Other,,,CLEATOR,AZ,US,2929215.0,Seed,2929215.0,2026-11-02,1,edgar
+c_c8130197cd24,"AIM Processing, Inc.",,,Other,,2023,BEACHWOOD,OH,US,14750000.0,Early,14750000.0,2026-11-02,1,edgar
+c_82be03646afa,"RMX INDUSTRIES, INC.",,,Other Technology,,2022,DALLAS,TX,US,295550.0,Pre-Seed,295550.0,2026-11-02,1,edgar
+c_0d4791daddfa,"Unusual Machines, Inc.",,,Other,,,ORLANDO,FL,US,0.0,Pre-Seed,0.0,2026-11-02,1,edgar
+c_47e6223be95b,"HData, Inc.",,,Other,,2023,LOCKPORT,IL,US,8000701.0,Early,8000701.0,2026-11-02,1,edgar
+c_caab9af127b2,"ECFX, Inc.",,,Other Technology,,,VENICE,CA,US,11288130.0,Early,11288130.0,2026-11-02,1,edgar
+c_f7b32695b064,"Summer, PBC",,,Other Technology,,,NEW YORK,NY,US,2999997.0,Seed,2999997.0,2026-11-02,1,edgar
+c_8b2dd0799841,"ADVOCATE SOUTHWEST AMBULATORY SURGERY CENTER, L.L.C.",,,Other Health Care,,,TINLEY PARK,IL,US,188724.0,Pre-Seed,188724.0,2026-11-02,1,edgar
+c_41af2770993b,Nuckle Ai Corp.,,,Other Technology,,2026,Plano,TX,US,120000.0,Pre-Seed,120000.0,2026-10-26,1,edgar
+c_228666b43501,"RYCO.IO, INC.",,,Business Services,,2026,TAMPA,FL,US,,Seed,,2026-10-26,1,edgar
+c_d8d62ac62bc5,Soda Bossa Beverages,,,Manufacturing,,,SHERIDAN,WY,US,1000000.0,Seed,1000000.0,2026-10-26,1,edgar
+c_dcc06c67bd1e,"Ready Chapter 1, Inc.",,,Other Technology,,2022,LAKELAND,FL,US,1080000.0,Seed,1080000.0,2026-10-26,1,edgar
+c_89ebcba4faaa,"Otto Recruiting, Inc.",,,Business Services,,2026,SAN FRANCISCO,CA,US,1500000.0,Seed,1500000.0,2026-10-26,1,edgar
+c_9f609dbb1e2b,TCM Life Science Inc.,,,Biotechnology,,2026,NEWARK,DE,US,,Seed,,2026-10-26,1,edgar
+c_2e92dd6c976b,Warp Sciences Inc.,,,Other Technology,,2026,PORTOLA VALLEY,CA,US,218459997.0,Later,218459997.0,2026-10-26,1,edgar
+c_3e9ac1fb56a7,"Academa, Inc.",,,Other Technology,,2025,DOVER,DE,US,100000.0,Pre-Seed,100000.0,2026-10-26,1,edgar
+c_46a4eb2c4539,AdhereBio LLC,,,Biotechnology,,2026,FORT LAUDERDALE,FL,US,5000000.0,Early,5000000.0,2026-10-26,1,edgar
+c_bdf633176b85,"DIFFERENT LABS, INC.",,,Other Technology,,2023,CAMPBELL,CA,US,50509994.0,Later,50509994.0,2026-10-26,1,edgar
+c_3848d27d8a56,"ULIFE Brands, Inc.",,,Other Health Care,,2025,CARSON CITY,NV,US,1100000.0,Seed,1100000.0,2026-10-26,1,edgar
+c_96f76c24833f,"Navigate Agent, Inc",,,Other Technology,,2026,TACOMA,WA,US,130000.0,Pre-Seed,130000.0,2026-10-26,1,edgar
+c_aaf5ed3f1ee2,"Ebb Health, Inc.",,,Other Health Care,,2025,PORTLAND,OR,US,900000.0,Seed,900000.0,2026-10-26,1,edgar
+c_df3f7a11e5e1,"DEALHEAD, INC.",,,Other Technology,,2026,NASHVILLE,TN,US,1000000.0,Seed,1000000.0,2026-10-26,1,edgar
+c_ddddd8a636a0,Bioliberty Ltd,,,Other Technology,,,EDINBURGH,X0,US,660905.0,Seed,660905.0,2026-10-26,1,edgar
+c_0eff5061a589,"albane meaningful giving, Inc.",,,Other Technology,,2025,NEW YORK,NY,US,950000.0,Seed,950000.0,2026-10-26,1,edgar
+c_94102f091da0,"GracePay, Inc.",,,Other Technology,,2026,Des Moines,IA,US,1200000.0,Seed,1200000.0,2026-10-26,1,edgar
+c_55b113a9b86c,"PlayerSense Systems, Inc.",,,Other Technology,,2025,ATLANTA,GA,US,1000000.0,Seed,1000000.0,2026-10-26,1,edgar
+c_f4b5585c87e3,"VERIONYX, INC.",,,Other Health Care,,,LAGUNA HILLS,CA,US,,Seed,,2026-10-26,1,edgar
+c_917ef5aa5343,"Longview Restoration Group, Inc.",,,Other,,2025,NASHVILLE,TN,US,14050000.0,Early,14050000.0,2026-10-26,1,edgar
+c_b6e2350d8638,"Mindwave Medical, Inc.",,,Other Technology,,2025,KNOXVILLE,TN,US,5000000.0,Early,5000000.0,2026-10-26,1,edgar
+c_bb26f8907036,"Overwatch Data, Inc.",,,Other Technology,,2022,BROOKLYN,NY,US,15199984.0,Later,15199984.0,2026-10-26,1,edgar
+c_c9f05b2eb1e0,Else Nutrition Holdings Inc.,,,Other,,,SURREY,A1,US,618750.0,Seed,618750.0,2026-10-26,1,edgar
+c_70ab2a7cf8ff,"BigHat Biosciences, Inc.",,,Biotechnology,,,SAN MATEO,CA,US,79999947.0,Later,79999947.0,2026-10-26,1,edgar
+c_41a1d789a414,Geophysical Technology Inc.,,,Other Technology,,,Stafford,TX,US,4499999.0,Early,4499999.0,2026-10-26,1,edgar
+c_75f4bdaa6352,Opus Databento CS LLC,,,Other Technology,,2026,ATLANTA,GA,US,4000000.0,Early,4000000.0,2026-10-23,1,edgar
+c_d40d9e06f3c7,"Advanced Glass Holdings, Inc.",,,Other,,2023,WILMETTE,IL,US,2000000.0,Seed,2000000.0,2026-10-23,1,edgar
+c_5d950da5f836,RSYNQ Corp,,,Other Technology,,2026,TORRANCE,CA,US,6000000.0,Early,6000000.0,2026-10-23,1,edgar
+c_0cd1cb6e988d,Tru Fit Tax & Planning Inc.,,,Business Services,,2025,RUMSON,NJ,US,2000000.0,Seed,2000000.0,2026-10-23,1,edgar
+c_250fbfab7085,"Push Matcha, Inc",,,Other,,2026,WILMINGTON,DE,US,2000000.0,Seed,2000000.0,2026-10-23,1,edgar
+c_7a5f718cac21,"Cedar Lodge Ventures, LLC",,,Other,,2026,FOLSOM,CA,US,325000.0,Pre-Seed,325000.0,2026-10-23,1,edgar
+c_0dff66a6ef8e,Caplens Corp,,,Other Technology,,2026,LONDON,X0,US,5000000.0,Early,5000000.0,2026-10-23,1,edgar
+c_be0a5968eddb,"Navispend, Inc.",,,Other Technology,,2026,Avon,CT,US,16312226.0,Later,16312226.0,2026-10-23,1,edgar
+c_ecbc89b2ce23,"Precision Exchange, Inc.",,,Other,,2026,LAKE WORTH BEACH,FL,US,500000.0,Seed,500000.0,2026-10-23,1,edgar
+c_7f65096ec6fe,"UpLearn Now, Inc.",,,Other Technology,,2025,BELLEVUE,WA,US,1000000.0,Seed,1000000.0,2026-10-23,1,edgar
+c_7ff574366c9a,"Elucida Labs, Inc.",,,Other Technology,,2025,SAN JOSE,CA,US,3000000.0,Early,3000000.0,2026-10-23,1,edgar
+c_a96de1a5eaed,Stardust Metal Corp.,,,Other,,,TORONTO,A6,US,10170312.0,Early,10170312.0,2026-10-23,1,edgar
+c_2cd48c6780bb,Alercell Inc,,,Biotechnology,,,"BOZEMAN, US",MT,US,1500000.0,Seed,1500000.0,2026-10-19,1,edgar
+c_b52d765bb7b4,Satlyt Inc.,,,Other Technology,,2024,SUNNYVALE,CA,US,9012239.0,Early,9012239.0,2026-10-19,1,edgar
+c_7435dcb2c5e7,"Theravie Pharma, Inc.",,,Biotechnology,,2025,SAN DIEGO,CA,US,2250000.0,Seed,2250000.0,2026-10-19,1,edgar
+c_809fafb35a2b,"Juice Integration, Inc.",,,Other Technology,,,NEW YORK,NY,US,2500000.0,Seed,2500000.0,2026-10-19,1,edgar
+c_a39fffb2ff2d,"Nice Robotics, Inc.",,,Other Technology,,2026,MASON,OH,US,200000.0,Pre-Seed,200000.0,2026-10-19,1,edgar
+c_b1e2f0da2006,Altoona Development Ltd Liability Co,,,Other,,2026,NEW YORK,NY,US,5000000.0,Early,5000000.0,2026-10-19,1,edgar
+c_3c3ae74046fc,Glows Heavy LLC,,,Other,,2026,LOS ANGELES,CA,US,75000.0,Pre-Seed,75000.0,2026-10-19,1,edgar
+c_1c2f7b42b71a,"Island Health Partners, LLC",,,Other Health Care,,2026,HONOLULU,HI,US,4530000.0,Early,4530000.0,2026-10-19,1,edgar
+c_56ea187c0990,"VERIFREIGHT, INC.",,,Other Technology,,2026,FRANKLIN,TN,US,500000.0,Seed,500000.0,2026-10-19,1,edgar
+c_1343efee8ea6,nectarflow LLC,,,Other Technology,,2024,SCOTTSDALE,AZ,US,185000.0,Pre-Seed,185000.0,2026-10-19,1,edgar
+c_c80f8c32bbb2,POP-UP FRONTS LTD,,,Business Services,,2026,LONDON,X0,US,333000.0,Pre-Seed,333000.0,2026-10-19,1,edgar
+c_57316763bc4e,Saro Robotics Inc.,,,Other Technology,,2026,NEW YORK,NY,US,,Seed,,2026-10-19,1,edgar
+c_d0c9bea17c55,Omnishot.ai Inc.,,,Other Technology,,2026,BEAR,DE,US,22500.0,Pre-Seed,22500.0,2026-10-19,1,edgar
+c_35a16ec229ed,"ColoWatch, Inc. /MD/",,,Other Health Care,,2023,GAITHERSBURG,MD,US,3000000.0,Early,3000000.0,2026-10-19,1,edgar
+c_dc40ded16e52,Next Level Blueline Ventures 1 LLC,,,Other,,2026,ASHEVILLE,NC,US,2000000.0,Seed,2000000.0,2026-10-19,1,edgar
+c_8a43fd763485,Solfera Inc,,,Other Technology,,2025,BROOKLYN,NY,US,900000.0,Seed,900000.0,2026-10-19,1,edgar
+c_cb09bee1d1a3,"melten.ai, Inc.",,,Other Technology,,2026,CAMPBELL,CA,US,2285.0,Pre-Seed,2285.0,2026-10-19,1,edgar
+c_d01d8e4ba6fa,Sentia Holdings Inc.,,,Other Technology,,2026,LOUISVILLE,KY,US,3750000.0,Early,3750000.0,2026-10-19,1,edgar
+c_7775a54c390b,Mikri Inc.,,,Other Health Care,,2026,BOSTON,MA,US,2000000.0,Seed,2000000.0,2026-10-19,1,edgar
+c_810676fa2a21,"Amarillo Title, LLC",,,Other,,,AMARILLO,TX,US,750000.0,Seed,750000.0,2026-10-19,1,edgar
+c_29ddddd9c0e8,Precision IO Group Inc.,,,Other Technology,,,MIAMI,FL,US,8542758.0,Early,8542758.0,2026-10-19,1,edgar
+c_66b99a21ae20,"MODEL ONCOLOGY, LLC",,,Other Health Care,,2024,NASHVILLE,TN,US,17500000.0,Later,17500000.0,2026-10-19,1,edgar
+c_ed5a9120d305,"MyVillage, Inc.",,,Other Technology,,2024,Culver City,CA,US,7599995.0,Early,7599995.0,2026-10-19,1,edgar
+c_016284932577,Agape-1 Technology Inc.,,,Other Technology,,,SAN JOSE,CA,US,8000000.0,Early,8000000.0,2026-10-19,1,edgar
+c_52e86f5654cb,"Into the Multiverse, Inc.",,,Other,,,AUSTIN,TX,US,3000000.0,Early,3000000.0,2026-10-19,1,edgar
+c_cf9a83005247,"Monetization Solutions, Inc.",,,Other,,2023,ATLANTA,GA,US,2000000.0,Seed,2000000.0,2026-10-19,1,edgar
+c_e99f11846cea,"Youtopia Marketplace, LLC",,,Other,,2022,LAKEWOOD,CO,US,20000002.0,Later,20000002.0,2026-10-19,1,edgar
+c_b1fb84d3ed97,"Adela, Inc.",,,Biotechnology,,,FOSTER CITY,CA,US,12000000.0,Early,12000000.0,2026-10-19,1,edgar
+c_edd49fea9435,MEND NUTRITION INC.,,,Other,,,Long Island City,NY,US,3000000.0,Early,3000000.0,2026-10-19,1,edgar
+c_7eb980165db4,Sensydia Corp,,,Other,,,VALENCIA,CA,US,10859182.0,Early,10859182.0,2026-10-19,1,edgar
+c_d07c6cd4fe2c,Liqid Inc.,,,Other Technology,,,Westminster,CO,US,28450000.0,Later,28450000.0,2026-10-19,1,edgar
+c_ab5443ea6b48,"Glucose Health, Inc.",,,Other Health Care,,,BENTONVILLE,AR,US,60000.0,Pre-Seed,60000.0,2026-10-19,1,edgar
+c_6b639b295202,BARKSDALE RESOURCES CORP.,,,Other,,,VANCOUVER,A1,US,90141.0,Pre-Seed,90141.0,2026-10-19,1,edgar
+c_3162ce204103,"Knowable Labs, Inc.",,,Other Technology,,2026,SARATOGA,CA,US,310000.0,Pre-Seed,310000.0,2026-10-16,1,edgar
+c_3c2de73c464a,StrikeArc Labs Inc.,,,Other,,2026,BIRMINGHAM,MI,US,500000.0,Seed,500000.0,2026-10-16,1,edgar
+c_18753da3a340,"Lamina Surgical, Inc.",,,Other Health Care,,2024,OAKLAND,CA,US,5000000.0,Early,5000000.0,2026-10-16,1,edgar
+c_6282ec84d211,"Vernex, Inc.",,,Other Technology,,2026,NEWARK,DE,US,1400000.0,Seed,1400000.0,2026-10-16,1,edgar
+c_98413ecbb8c7,Motaris Inc.,,,Other Technology,,2026,ANN ARBOR,MI,US,300000.0,Pre-Seed,300000.0,2026-10-16,1,edgar
+c_ab9909eb81d0,"Hard Pill To Swallow, Inc.",,,Manufacturing,,2026,MARINA DEL REY,CA,US,1500000.0,Seed,1500000.0,2026-10-09,1,edgar
+c_bafbbad027c2,Rapid Brain Labs Co,,,Other Technology,,2026,PHILADELPHIA,PA,US,300000.0,Pre-Seed,300000.0,2026-10-09,1,edgar
+c_25d05b7f66a0,"Deep Economy I, LLC",,,Other,,2026,CARLSBAD,CA,US,5000000.0,Early,5000000.0,2026-10-09,1,edgar
+c_bc3afcd8d091,Terribly Kind People Ltd Liability Co,,,Other,,2026,NEW YORK,NY,US,6500000.0,Early,6500000.0,2026-10-09,1,edgar
+c_124f6b81ebc1,Webaroo LLC,,,Other Technology,,2022,Fort Myers,FL,US,1000000.0,Seed,1000000.0,2026-10-09,1,edgar
+c_85323164e356,NOVASPARK ENERGY Corp,,,Manufacturing,,2022,HOUSTON,TX,US,900000.0,Seed,900000.0,2026-10-09,1,edgar
+c_09615e59f558,"Varimax Holdings, LLC",,,Other,,2026,AUSTIN,TX,US,2650000.0,Seed,2650000.0,2026-10-09,1,edgar
+c_b88e971fadbf,"COPPERPILOT, INC.",,,Other Technology,,2025,NEWARK,DE,US,300000.0,Pre-Seed,300000.0,2026-10-09,1,edgar
+c_67ca2bfb2ac6,"SAGEPILOT AI, INC.",,,Other Technology,,2025,LEWES,DE,US,1165000.0,Seed,1165000.0,2026-10-09,1,edgar
+c_e9a0ab38e07b,Ritrova Inc.,,,Other Technology,,2026,RED BANK,NJ,US,1500000.0,Seed,1500000.0,2026-10-09,1,edgar
+c_f5aa867ed6f0,Liftline Corp.,,,Other Technology,,2026,NY,NY,US,400000.0,Pre-Seed,400000.0,2026-10-09,1,edgar
+c_17340a637996,ProgressPath AI,,,Other Technology,,2026,BEAUMONT,CA,US,500000.0,Seed,500000.0,2026-10-09,1,edgar
+c_32faa0b3b75c,Software Development Associates Inc.,,,Other,,,JUPITER,FL,US,40000000.0,Later,40000000.0,2026-10-09,1,edgar
+c_b4a8e39097f3,"Big Blue Technologies, Inc.",,,Other,,2023,CHEYENNE,WY,US,1371925.0,Seed,1371925.0,2026-10-09,1,edgar
+c_99ec3c54489a,Innoven Energy LLC,,,Other Technology,,,SOLANA BEACH,CA,US,18146966.0,Later,18146966.0,2026-10-09,1,edgar
+c_9fa0e293fa61,"Tall City Title, LLC",,,Other,,,MIDLAND,TX,US,750000.0,Seed,750000.0,2026-10-09,1,edgar
+c_b97d74cce287,"Anuwell, Inc.",,,Other Technology,,2026,MIAMI,FL,US,500000.0,Seed,500000.0,2026-10-09,1,edgar
+c_2a690eaa34d0,"RAKIYA SYSTEMS, INC.",,,Other Technology,,2026,DALLAS,TX,US,3000000.0,Early,3000000.0,2026-10-09,1,edgar
+c_a8bf350e8ffe,ClearOffice Inc.,,,Other Technology,,2025,FAIRFAX,VA,US,1000000.0,Seed,1000000.0,2026-10-09,1,edgar
+c_59c3ca78092e,222 Show Ltd Liability Co,,,Other,,2026,NEW YORK,NY,US,2400000.0,Seed,2400000.0,2026-10-09,1,edgar
+c_cf1d9463a83a,"Nursient, Inc.",,,Other,,2026,HAMSTEAD,NC,US,1200000.0,Seed,1200000.0,2026-10-09,1,edgar
+c_09cfc06b9181,"Settle Data, Inc.",,,Other Technology,,2026,NEW YORK,NY,US,2000000.0,Seed,2000000.0,2026-10-09,1,edgar
+c_141c3f1c1ee7,"Athanor Compute, Inc.",,,Other Technology,,2026,SAN FRANCISCO,CA,US,150000000.0,Later,150000000.0,2026-10-09,1,edgar
+c_b34afa5a6aa1,"Mind Rhythms, Inc.",,,Other Technology,,,Richmond,VA,US,200000.0,Pre-Seed,200000.0,2026-10-09,1,edgar
+c_097ca5d57088,"HTD Health, Inc.",,,Other Technology,,2025,NEW YORK,NY,US,570068.0,Seed,570068.0,2026-10-09,1,edgar
+c_d61b95d0a700,Micdrop LLC,,,Other Technology,,2024,NORTH HOLLYWOOD,CA,US,10000.0,Pre-Seed,10000.0,2026-10-09,1,edgar
+c_8a94c7023612,"AlignAI, LLC",,,Other Technology,,2022,ST. LOUIS,MO,US,350000.0,Pre-Seed,350000.0,2026-10-09,1,edgar
+c_9ebfcdab90b6,"CulinaryOne, LLC",,,Manufacturing,,2023,LINCOLN,CA,US,1000000.0,Seed,1000000.0,2026-10-09,1,edgar
+c_3cf9c9c9cf94,Seen Partners Inc.,,,Other Technology,,2025,NEW YORK,NY,US,12189952.0,Early,12189952.0,2026-10-09,1,edgar
+c_004a001a8a06,Devin Experience Inc.,,,Other,,2025,MIAMI,FL,US,1500000.0,Seed,1500000.0,2026-10-09,1,edgar
+c_e6d8c5058faa,"UW Labs, Inc.",,,Other Technology,,2026,MCKINNEY,TX,US,325000.0,Pre-Seed,325000.0,2026-10-09,1,edgar
+c_7e3f71a45371,"Swarm Defense Technologies, Inc.",,,Other Technology,,2026,AUBURN HILLS,MI,US,2040000.0,Seed,2040000.0,2026-10-09,1,edgar
+c_26e545ee252e,American Metal Inc,,,Other,,2025,STAFFORD,TX,US,1600000.0,Seed,1600000.0,2026-10-09,1,edgar
+c_f7ac2426d30c,Eve Nexus Inc.,,,Manufacturing,,,PARSIPPANY,NJ,US,60330000.0,Later,60330000.0,2026-10-09,1,edgar
+c_8312d044e605,"POSEIDON'S FORGE, INC.",,,Other,,2025,FALL RIVER,MA,US,2000000.0,Seed,2000000.0,2026-10-09,1,edgar
+c_806a18f66921,UMEP Corp.,,,Other,,2025,Minneapolis,MN,US,3971355.0,Early,3971355.0,2026-10-09,1,edgar
+c_7852145a461c,"Black Rhino Companies, Inc.",,,Other,,2025,MANSFIELD,TX,US,450000.0,Pre-Seed,450000.0,2026-10-09,1,edgar
+c_7852145a461c,"Black Rhino Companies, Inc.",,,Other,,2025,MANSFIELD,TX,US,280000.0,Pre-Seed,280000.0,2026-10-09,1,edgar
+c_8417db02b813,"Notes Frequencies, Inc.",,,Other Technology,,2024,NEW YORK,NY,US,6209868.0,Early,6209868.0,2026-10-05,1,edgar
+c_9e8cbeeabef7,Goated Ventures Inc.,,,Other Technology,,2026,LAS VEGAS,NV,US,15000000.0,Later,15000000.0,2026-10-05,1,edgar
+c_a2139e651c8a,"Cardinal Club, LLC",,,Other,,2025,CHARLESTON,SC,US,50000000.0,Later,50000000.0,2026-10-05,1,edgar
+c_67afd406a762,"Factron AI, Inc",,,Other Technology,,2025,CHICAGO,IL,US,500000.0,Seed,500000.0,2026-10-05,1,edgar
+c_e3ecbabc0e2f,PurposeBook LLC,,,Other Technology,,2026,Atlanta,GA,US,2000000.0,Seed,2000000.0,2026-10-05,1,edgar
+c_cd1a647b63ef,"Kepler Defense Industries, Inc.",,,Other Technology,,2026,GOLDEN,CO,US,600000.0,Seed,600000.0,2026-10-05,1,edgar
+c_a4d59b225e87,Eldil Corp.,,,Other Technology,,2025,MOSCOW,ID,US,6000000.0,Early,6000000.0,2026-10-05,1,edgar
+c_4590b768c66d,"Kitchen Refresh, Inc.",,,Other,,,BISMARCK,ND,US,,Seed,,2026-10-05,1,edgar
+c_4590b768c66d,"Kitchen Refresh, Inc.",,,Other,,,BISMARCK,ND,US,,Seed,,2026-10-05,1,edgar
+c_2dcd2644afad,1Stayz Inc,,,Other Technology,,2026,SHERIDAN,WY,US,500000.0,Seed,500000.0,2026-10-05,1,edgar
+c_9b7a1d19dff6,"Zonaliz, Inc.",,,Biotechnology,,2026,PALO ALTO,CA,US,,Seed,,2026-10-05,1,edgar
+c_4bd28109cbd8,"RIVER OTTER RENEWABLES, INC.",,,Other,,2023,STOW,MA,US,1500000.0,Seed,1500000.0,2026-10-05,1,edgar
+c_a55bd16642f3,Mosh Technologies Inc.,,,Other Technology,,2025,NEW YORK,NY,US,250000.0,Pre-Seed,250000.0,2026-10-05,1,edgar
+c_cc46c73be852,Red Dune Resources Ltd.,,,Other,,2026,Vancouver,A1,US,347807.0,Pre-Seed,347807.0,2026-10-05,1,edgar
+c_f4a6d06318a6,"Panlaw Ventures, Inc.",,,Business Services,,2026,MEMPHIS,TN,US,1800000.0,Seed,1800000.0,2026-10-05,1,edgar
+c_8e57ac5bfd5e,Dating Diaries Inc.,,,Other Technology,,2026,NEW YORK,NY,US,100000.0,Pre-Seed,100000.0,2026-10-05,1,edgar
+c_9d320bd12238,"BAM Life, Inc.",,,Other Technology,,2025,LOS ALTOS,CA,US,500000.0,Seed,500000.0,2026-10-05,1,edgar
+c_a83dee69e418,"Henshin AI, Inc.",,,Other Technology,,2026,SAN JOSE,CA,US,15000.0,Pre-Seed,15000.0,2026-10-05,1,edgar
+c_36ea7ab6d189,ORGN Technologies Inc.,,,Other,,2026,RICHMOND,A1,US,900000.0,Seed,900000.0,2026-10-05,1,edgar
+c_85b4c9aaac04,Coulair Inc.,,,Other Technology,,2025,BURLINGTON,VT,US,4750000.0,Early,4750000.0,2026-10-05,1,edgar
+c_7e3f71a45371,"Swarm Defense Technologies, Inc.",,,Other Technology,,2026,AUBURN HILLS,MI,US,2000000.0,Seed,2000000.0,2026-10-05,1,edgar
+c_ed22e68fbdd6,Hadestown UK Tour Ltd Liability Co,,,Other,,2026,NEW YORK,NY,US,3500000.0,Early,3500000.0,2026-10-05,1,edgar
+c_a6e0653ee4dc,LAACClamp Inc.,,,Biotechnology,,2023,COLUMBUS,OH,US,900000.0,Seed,900000.0,2026-10-05,1,edgar
+c_27e5fa9df78e,EKKL LLC,,,Other,,2025,SCOTTSDALE,AZ,US,30000000.0,Later,30000000.0,2026-10-05,1,edgar
+c_be0868252700,"Eyequant, Inc.",,,Other,,2025,PROVIDENCE,RI,US,1598500.0,Seed,1598500.0,2026-10-05,1,edgar
+c_a7e0f50997d8,Elements Holdco 1 Ltd,,,Other,,2024,ST HELIER,Y9,US,,Seed,,2026-10-05,1,edgar
+c_7f65bf0daa8b,Metaview Technologies Inc.,,,Other Technology,,2021,LONDON,X0,US,59999954.0,Later,59999954.0,2026-10-05,1,edgar
+c_6d8403689bc5,Canex Metals Inc.,,,Other,,,CALGARY,A0,US,6749436.0,Early,6749436.0,2026-10-05,1,edgar
+c_5cc535b3ef9c,"Bond Biosciences, Inc.",,,Other Health Care,,,Parkville,MO,US,15000000.0,Later,15000000.0,2026-10-05,1,edgar
+c_40cbb86c5431,ARES STRATEGIC MINING INC.,,,Other,,,VANCOUVER,A1,US,250192.0,Pre-Seed,250192.0,2026-10-05,1,edgar
+c_00572c4449f1,VR Resources Ltd.,,,Other,,,VANCOUVER,A1,US,6036425.0,Early,6036425.0,2026-10-05,1,edgar
+c_6bde2822bf64,"PELVITAL USA, INC.",,,Other Health Care,,,EAGAN,MN,US,4000000.0,Early,4000000.0,2026-10-05,1,edgar
+c_a321d337f30c,Brother Justus Whiskey Co.,,,Manufacturing,,,Minneapolis,MN,US,3000000.0,Early,3000000.0,2026-10-05,1,edgar
+c_f677824daa72,"Walden Local, Inc.",,,Other,,,TEWKSBURY,MA,US,10000000.0,Early,10000000.0,2026-10-05,1,edgar
+c_917e5f3f0391,Virtual Incision Corp,,,Biotechnology,,,LINCOLN,NE,US,80140041.0,Later,80140041.0,2026-10-05,1,edgar
+c_c1b9c10bc51f,SEA LTD,,,Other,,,COLUMBUS,OH,US,3696940.0,Early,3696940.0,2026-10-05,1,edgar
+c_6431f66b07b9,Nordic 15 LLC,,,Other,,2026,Fall City,WA,US,3000000.0,Early,3000000.0,2026-10-02,1,edgar
+c_da01674395b6,Photonic Muscle LLC,,,Other Technology,,2025,Alpharetta,GA,US,,Seed,,2026-10-02,1,edgar
+c_b75dbcb157c0,"ALTIUS ORTHOPEDICS, INC.",,,Other Health Care,,2025,LOGAN,UT,US,2400000.0,Seed,2400000.0,2026-10-02,1,edgar
+c_c24e47ba79ce,"Renovare Therapeutics, Inc.",,,Biotechnology,,2026,BOULDER,CO,US,1000000.0,Seed,1000000.0,2026-10-02,1,edgar
+c_48da7c9a8fa7,"Confirm Global, Inc.",,,Other,,2025,LITTLETON,CO,US,425000.0,Pre-Seed,425000.0,2026-10-02,1,edgar
+c_7012f4814a36,Capintra Settlement Exchange Ltd,,,Other,,2026,DENVER,CO,US,9000000.0,Early,9000000.0,2026-10-02,1,edgar
+c_a42d5c994d43,"Circlz Labs, Inc.",,,Other Technology,,2026,SAN FRANCISCO,CA,US,100000.0,Pre-Seed,100000.0,2026-09-28,1,edgar
+c_e221c0d232dc,"Xact Bio, Inc.",,,Biotechnology,,2024,BOSTON,MA,US,17999997.0,Later,17999997.0,2026-09-28,1,edgar
+c_f69ae9867d24,Myotis Inc.,,,Other Technology,,2025,HAMILTON,OH,US,500000.0,Seed,500000.0,2026-09-28,1,edgar
+c_f36eb1dbbbaf,Laurentide Therapeutics Inc.,,,Pharmaceuticals,,2026,ATLANTA,GA,US,100000.0,Pre-Seed,100000.0,2026-09-28,1,edgar
+c_1b8ceac6ee42,"Pace Pharmaceuticals, Inc.",,,Biotechnology,,2024,CUPERTINO,CA,US,,Seed,,2026-09-28,1,edgar
+c_3f31d77d0792,"Astramir, Inc.",,,Other Technology,,2026,LAS VEGAS,NV,US,5000000.0,Early,5000000.0,2026-09-28,1,edgar
+c_393c3bd19e47,GSG Emerald Coast Growers Holdings LLC,,,Other,,2026,CHICAGO,IL,US,4550000.0,Early,4550000.0,2026-09-28,1,edgar
+c_bbe03b8070bd,Coda AI Inc,,,Computers,,2026,BELLEVUE,WA,US,4000000.0,Early,4000000.0,2026-09-28,1,edgar
+c_648fe29cf199,FULL STOP HOLDINGS LLC,,,Other,,2026,MIAMI,FL,US,1000000.0,Seed,1000000.0,2026-09-28,1,edgar
+c_e78d7ee3a252,Sydney Collective LLC,,,Business Services,,2026,KALISPELL,MT,US,,Seed,,2026-09-28,1,edgar
+c_64d0d1941041,RSI Holdings Group LLC,,,Other,,2026,WILMINGTON,DE,US,1000000.0,Seed,1000000.0,2026-09-28,1,edgar
+c_6fcc39771f85,SoberSphere Inc,,,Other Technology,,2025,PALM DESERT,CA,US,500000.0,Seed,500000.0,2026-09-28,1,edgar
+c_54d6994e040e,"Emmi Health, Inc",,,Other Health Care,,2026,New York,NY,US,250000.0,Pre-Seed,250000.0,2026-09-28,1,edgar
+c_aea3f83ce850,"Alpfa Medical, Inc.",,,Other Health Care,,2021,PALO ALTO,CA,US,100268055.0,Later,100268055.0,2026-09-28,1,edgar
+c_82d841fb9a4d,Aran Operations LLC,,,Other,,2026,NEW YORK,NY,US,550000.0,Seed,550000.0,2026-09-28,1,edgar
+c_d1508d6cae4c,"PFARADIGM Health, Inc.",,,Other Health Care,,2026,PALO ALTO,CA,US,56053611.0,Later,56053611.0,2026-09-28,1,edgar
+c_3b831a27d698,"Q-Immune, Inc.",,,Biotechnology,,2025,SEATTLE,WA,US,1000000.0,Seed,1000000.0,2026-09-28,1,edgar
+c_c9085108ca77,SPRTN TECHNOLOGIES INC.,,,Other Technology,,2026,RALEIGH,NC,US,1000000.0,Seed,1000000.0,2026-09-28,1,edgar
+c_54924d8b6e10,CSignum Ltd.,,,Other Technology,,,WEST LOTHIAN,X0,US,760500.0,Seed,760500.0,2026-09-28,1,edgar
+c_ce6795e6db48,Cargo Produce Inc.,,,Other Technology,,2023,AUSTIN,TX,US,5535046.0,Early,5535046.0,2026-09-28,1,edgar
+c_b2f20660d838,"Pictura Bio US, Inc.",,,Biotechnology,,2026,OXFORD,X0,US,17460598.0,Later,17460598.0,2026-09-28,1,edgar
+c_b2f20660d838,"Pictura Bio US, Inc.",,,Biotechnology,,2026,OXFORD,X0,US,15000000.0,Later,15000000.0,2026-09-28,1,edgar
+c_6962e8dc038d,National Mechanical Services Inc,,,Other,,2025,ATLANTA,GA,US,,Seed,,2026-09-28,1,edgar
+c_477469a19436,"iodyne, Inc.",,,Other Technology,,2026,WILMINGTON,DE,US,12000000.0,Early,12000000.0,2026-09-28,1,edgar
+c_4b78a86487f8,"Chuck Waste, Inc",,,Other Technology,,2023,WALKER,MI,US,7000000.0,Early,7000000.0,2026-09-28,1,edgar
+c_7f0fceb4487e,"Catalyst Sports Ventures, LLC",,,Other,,2025,TAMPA,FL,US,500000.0,Seed,500000.0,2026-09-28,1,edgar
+c_d89c587e00ca,"Kavia AI, Inc.",,,Other Technology,,2025,SAN FRANCISCO,CA,US,3050003.0,Early,3050003.0,2026-09-28,1,edgar
+c_a2b99893c0a4,Brand Harbor Inc.,,,Other Technology,,2025,SAINT PETERSBURG,FL,US,2500000.0,Seed,2500000.0,2026-09-28,1,edgar
+c_5e640db9365a,GLEAN IP HOLDINGS INC.,,,Other,,2025,SCARSDALE,NY,US,1100000.0,Seed,1100000.0,2026-09-28,1,edgar
+c_ce7a747aec91,"Vertical Longevity Pharmaceuticals, Inc.",,,Biotechnology,,2024,IRVINE,CA,US,110000.0,Pre-Seed,110000.0,2026-09-28,1,edgar
+c_41e2f82c7967,Audivi AI Inc.,,,Other Technology,,2024,MILFORD,OH,US,1500000.0,Seed,1500000.0,2026-09-28,1,edgar
+c_f69f81da184f,Exa Labs Inc.,,,Other Technology,,,San Francisco,CA,US,247488419.0,Later,247488419.0,2026-09-28,1,edgar
+c_374c63527d26,Left Main REI Inc.,,,Other Technology,,2025,CHARLOTTE,NC,US,5500000.0,Early,5500000.0,2026-09-28,1,edgar
+c_ab559e3c70e7,"Evia Bio, Inc.",,,Biotechnology,,,Minneapolis,MN,US,5453532.0,Early,5453532.0,2026-09-28,1,edgar
+c_cf038eb22d04,Sunflower Labs Inc.,,,Other Technology,,,SAN CARLOS,CA,US,20000000.0,Later,20000000.0,2026-09-28,1,edgar
+c_7e3428a0a06f,ARGO GRAPHENE SOLUTIONS CORP.,,,Other,,,VANCOUVER,A1,US,13025.0,Pre-Seed,13025.0,2026-09-28,1,edgar
+c_35348996ed10,"ZIN BOATS, INC.",,,Other,,,SEATTLE,WA,US,5000000.0,Early,5000000.0,2026-09-28,1,edgar
+c_75c720cefb3b,"Helios Sports, Inc.",,,Other,,,PORTSMOUTH,NH,US,2000000.0,Seed,2000000.0,2026-09-28,1,edgar
+c_ee94c91a30bd,YM Corp,,,Other,,2025,SEWELL,NJ,US,1000000.0,Seed,1000000.0,2026-09-28,1,edgar
+c_d60e53758123,SANXUARY LLC,,,Other Technology,,2026,CHEYENNE,WY,US,500000.0,Seed,500000.0,2026-09-25,1,edgar
+c_2b281b7581e5,Prospera International Inc.,,,Other,,2026,AUSTIN,TX,US,,Seed,,2026-09-25,1,edgar
+c_daf68c21c92e,TDAA Technologies Corp.,,,Other Technology,,2023,COLORADO SPRINGS,CO,US,1175000.0,Seed,1175000.0,2026-09-25,1,edgar
+c_976b4f6e519a,"HOME Movie, LLC",,,Other,,2024,VALLEY VILLAGE,CA,US,1000000.0,Seed,1000000.0,2026-09-25,1,edgar
+c_55037d794b2b,"Camp Hope, LLC",,,Other,,2026,MIDDLETOWN,CT,US,700000.0,Seed,700000.0,2026-09-25,1,edgar
+c_bfd1684d360d,"Standard Thinking, Inc.",,,Computers,,2026,SEOUL,M5,US,50000.0,Pre-Seed,50000.0,2026-09-25,1,edgar
+c_e46712015130,"Lo Siento Spirits, Inc.",,,Manufacturing,,2026,VENICE,CA,US,5000000.0,Early,5000000.0,2026-09-25,1,edgar
+c_795e82f51571,Three Bucks Two Bags One LLC,,,Other,,2026,NEW YORK,NY,US,22000000.0,Later,22000000.0,2026-09-25,1,edgar
+c_cca3683b805d,Neander Inc.,,,Other Technology,,2026,SAN FRANCISCO,CA,US,2700000.0,Seed,2700000.0,2026-09-25,1,edgar
+c_6edbb2edefed,Teyon AI Inc.,,,Computers,,2026,PALO ALTO,CA,US,1.0,Pre-Seed,1.0,2026-09-25,1,edgar
+c_fe0fa87b244e,"Typewriter Therapeutics, Inc.",,,Biotechnology,,2022,CAMBRIDGE,MA,US,56299999.0,Later,56299999.0,2026-09-21,1,edgar
+c_9c4ae0859b32,Galvix Recovery Solutions Corp,,,Other Health Care,,2026,FAIRHOPE,AL,US,750000.0,Seed,750000.0,2026-09-21,1,edgar
+c_020c7ceaa639,"Medallion Racing VI, LLC",,,Other,,2026,NICHOLASVILLE,KY,US,,Seed,,2026-09-21,1,edgar
+c_f4379640551a,"FLI Twin Oaks Holdings, LLC",,,Other,,2026,GREENVILLE,SC,US,5000000.0,Early,5000000.0,2026-09-21,1,edgar
+c_ad7303ab6173,ReachBenefits 01-15 LLC,,,Other Technology,,2026,FLOWER MOUND,TX,US,75000000.0,Later,75000000.0,2026-09-21,1,edgar
+c_e90fae6e2cf7,"Fresenius Medical Care Will Clayton, LLC",,,Other Health Care,,2025,WALTHAM,MA,US,3789426.0,Early,3789426.0,2026-09-21,1,edgar
+c_5d38be9e57fb,Oberon Technology Holdings Inc.,,,Other Technology,,2026,SANTA MONICA,CA,US,5000000.0,Early,5000000.0,2026-09-21,1,edgar
+c_1ff08f9bf36c,"Parallel Robotics, Inc.",,,Other Technology,,2026,ANN ARBOR,MI,US,11310187.0,Early,11310187.0,2026-09-21,1,edgar
+c_732aa0af5137,"Build HABU, Inc.",,,Other,,2026,PHOENIX,AZ,US,1126000.0,Seed,1126000.0,2026-09-21,1,edgar
+c_435bcbd9b1c2,Sai Narke Enterprises Ltd,,,Business Services,,2026,ST PETER PORT,Y7,US,4500000.0,Early,4500000.0,2026-09-21,1,edgar
+c_c149857ba8f9,"FairAppeal, Inc.",,,Other Technology,,2026,CAMDEN,DE,US,,Seed,,2026-09-21,1,edgar
+c_01b330851b16,"Change Agent AI, Inc.",,,Other Technology,,2024,Herndon,VA,US,1797500.0,Seed,1797500.0,2026-09-21,1,edgar
+c_c03636582eb3,Meca Industries Corp,,,Other Health Care,,2026,Middletown,NJ,US,212500.0,Pre-Seed,212500.0,2026-09-21,1,edgar
+c_c979af9bb677,Meca Industries Corp,,,Other Health Care,,2026,LEWES,DE,US,212500.0,Pre-Seed,212500.0,2026-09-21,1,edgar
+c_b267c7701cfb,"Wellness Credit, LLC",,,Business Services,,2026,FRANKLIN,TN,US,1000000.0,Seed,1000000.0,2026-09-21,1,edgar
+c_cf4fe5ffd36a,"Six68 Technologies, Inc.",,,Other Technology,,2026,DENVER,CO,US,5000000.0,Early,5000000.0,2026-09-21,1,edgar
+c_11ebc85a4a93,"Credit Gnomes, Inc.",,,Other Technology,,2023,LIBERTY LAKE,WA,US,,Seed,,2026-09-21,1,edgar
+c_e7cdadd9326e,Therapeutic Neuromodulation Systems LLC,,,Biotechnology,,,METAIRIE,LA,US,5000000.0,Early,5000000.0,2026-09-21,1,edgar
+c_632cea50c934,"APOLLO AI LAB, CO.",,,Computers,,2026,SAN FRANCISCO,CA,US,,Seed,,2026-09-21,1,edgar
+c_d6bdc4817906,"Laser Light Holdings, Ltd",,,Telecommunications,,2023,Reston,VA,US,150000000.0,Later,150000000.0,2026-09-21,1,edgar
+c_3f9b7ea79e15,North Sky Metals Corp.,,,Other,,2023,WHITE ROCK,A1,US,129634.0,Pre-Seed,129634.0,2026-09-21,1,edgar
+c_ea86c2051637,Exep Atlantic Inc.,,,Other,,2026,NEW YORK,NY,US,57054.0,Pre-Seed,57054.0,2026-09-21,1,edgar
+c_ac97f759d21a,"Functional Longevity Labs, Inc.",,,Other Health Care,,2024,EASTON,MD,US,1000000.0,Seed,1000000.0,2026-09-21,1,edgar
+c_29b1365c3a9f,"Rebel Audio, Inc.",,,Other Technology,,2025,FRANKLIN,TN,US,14150000.0,Early,14150000.0,2026-09-21,1,edgar
+c_4a7c64db1830,Them3 Labs Inc.,,,Other Technology,,2026,BOYNTON BEACH,FL,US,,Seed,,2026-09-21,1,edgar
+c_f9c951793209,Monocacy Therapeutics Inc.,,,Biotechnology,,2025,MONROVIA,MD,US,49.0,Pre-Seed,49.0,2026-09-21,1,edgar
+c_eef1086c794d,"Paralign Health, Inc.",,,Other Technology,,2023,NEW YORK,NY,US,300000.0,Pre-Seed,300000.0,2026-09-21,1,edgar
+c_a22e5b9944d3,"Inquire, Inc.",,,Other,,2025,FALLS CHURCH,VA,US,5000000.0,Early,5000000.0,2026-09-21,1,edgar
+c_dea5ef553a36,"Disputed, Inc.",,,Other Technology,,2023,WASHOUGAL,WA,US,,Seed,,2026-09-21,1,edgar
+c_aa463d478a07,Next Wave Partners LLC,,,Business Services,,,LAS VEGAS,NV,US,500000.0,Seed,500000.0,2026-09-21,1,edgar
+c_7044557fac37,"3Helix, Inc.",,,Biotechnology,,2023,SALT LAKE CITY,UT,US,10000000.0,Early,10000000.0,2026-09-21,1,edgar
+c_1d0f66be246e,iQure Pharma Inc.,,,Other,,,SKILLMAN,NJ,US,4000000.0,Early,4000000.0,2026-09-21,1,edgar
+c_cf52fdfa0ff8,Maple Gold Mines Ltd.,,,Other,,,VANCOUVER,A1,US,428022.0,Pre-Seed,428022.0,2026-09-21,1,edgar
+c_9dca0e464a48,"Renovo Concepts, Inc.",,,Other Health Care,,,SAN ANTONIO,TX,US,10050000.0,Early,10050000.0,2026-09-21,1,edgar
+c_dbca5647a919,Viva Gold Corp.,,,Other,,,LANGLEY,A1,US,1901323.0,Seed,1901323.0,2026-09-21,1,edgar
+c_86fe859fd4f3,"Avery Therapeutics, Inc.",,,Biotechnology,,,TUCSON,AZ,US,15400000.0,Later,15400000.0,2026-09-21,1,edgar
+c_ce7326f89992,"Jupiter Biomedical Research, Inc.",,,Biotechnology,,,PALM BEACH GARDENS,FL,US,1000000.0,Seed,1000000.0,2026-09-21,1,edgar
+c_c1646fef3769,"BioStem Technologies, Inc.",,,Biotechnology,,,POMPANO BEACH,FL,US,40000000.0,Later,40000000.0,2026-09-21,1,edgar
+c_218fc706ca01,Shoot 360 Inc.,,,Other,,,VANCOUVER,WA,US,6000000.0,Early,6000000.0,2026-09-21,1,edgar
+c_9426351dea44,"Tenon Medical, Inc.",,,Other Health Care,,,LOS GATOS,CA,US,4308510.0,Early,4308510.0,2026-09-21,1,edgar
+c_2ac254a9cb39,Golden Arrow Resources Corp,,,Other,,,Vancouver,A1,US,1305355.0,Seed,1305355.0,2026-09-21,1,edgar
+c_0f507fda58f9,Lexaria Bioscience Corp.,,,Biotechnology,,,KELOWNA,A1,US,113492.0,Pre-Seed,113492.0,2026-09-21,1,edgar
+c_63db4673e044,"NEXT10, INC",,,Other,,,GREEN VALLEY,AZ,US,25000000.0,Later,25000000.0,2026-09-21,1,edgar
 c_5efc4b754a65,Sculpta,sculpta.bio,Ground truth biological training data,Healthcare,"AI-powered Drug Discovery, Biotech, Data Science",,San Francisco,CA,USA,,,,,0,yc
 c_bd6cda895929,Before Health,before.co,Building the last wearable.,Healthcare,"Consumer Health Services, Biotech, Digital Health, Women's Health",,San Francisco,CA,USA,,,,,0,yc
 c_68521f52c44c,Valkai,valkai.com,"Valkai deploys agent systems that accelerate the world's largest pharma, biotech, and medical device companies.",Healthcare,"Medical Devices, Biotech",,New York City,NY,USA,,,,,0,yc
