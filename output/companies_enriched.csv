@@ -455,7 +455,19 @@ c_f4379640551a,"FLI Twin Oaks Holdings, LLC",,,Other,,2026.0,GREENVILLE,SC,US,50
 c_ad7303ab6173,ReachBenefits 01-15 LLC,,,Other Technology,,2026.0,FLOWER MOUND,TX,US,75000000.0,Later,75000000.0,2026-09-21,1,edgar,,,,,
 c_e90fae6e2cf7,"Fresenius Medical Care Will Clayton, LLC",,,Other Health Care,,2025.0,WALTHAM,MA,US,3789426.0,Early,3789426.0,2026-09-21,1,edgar,,,,,
 c_1ff08f9bf36c,"Parallel Robotics, Inc.",,,Other Technology,,2026.0,ANN ARBOR,MI,US,11310187.0,Early,11310187.0,2026-09-21,1,edgar,,,,,
-c_732aa0af5137,"Build HABU, Inc.",,,Other,,2026.0,PHOENIX,AZ,US,1126000.0,Seed,1126000.0,2026-09-21,1,edgar,,,,,
+c_5f9712b808aa,HABU,buildhabu.com,"HABU is an AI-native real estate developer that builds apartments and townhomes. We're not a SaaS company, we don't sell to other developers. We are the developer. 
+
+We have $33M of projects secured from 2 properties that will earn $1.1M in revenue. All within 60 days. 
+
+The HABU OS uses agentic workflows, advanced GIS mapping, and development-specific workflow automation to manage the end-to-end process. The result is 20% faster project schedules, 10% lower project costs, and 20% higher project returns. We can manage 5x more projects per FTE compared then a non-AI developer.
+
+Developers are service providers for project investors: they find land, construct buildings, and operate and sell them for a profit. Our customers don't care how the projects are sourced or managed, only that they are completed on time and produce the forecasted returns. 
+
+We're *not* long term property owners, strictly the service provider (merchant developer), so we don't need a carry a big balance sheet and can scale faster. We're highly capital efficient and asset light. 
+
+Starting first with multifamily in high-growth Sunbelt regions and our long term vision is to be national-scale developer of multiple asset types such as retail, mixed use, self storage, and EV/AV infrastructure. 
+
+The multifamily market is $165B per year and all of commercial real estate is $534B per year. ",Other,"Hard Tech, Real Estate, Housing",2026.0,PHOENIX,AZ,US,1126000.0,Seed,1126000.0,2026-09-21,1,edgar+yc,,,,,
 c_435bcbd9b1c2,Sai Narke Enterprises Ltd,,,Business Services,,2026.0,ST PETER PORT,Y7,US,4500000.0,Early,4500000.0,2026-09-21,1,edgar,,,,,
 c_c149857ba8f9,"FairAppeal, Inc.",,,Other Technology,,2026.0,CAMDEN,DE,US,,Seed,,2026-09-21,1,edgar,,,,,
 c_01b330851b16,"Change Agent AI, Inc.",,,Other Technology,,2024.0,Herndon,VA,US,1797500.0,Seed,1797500.0,2026-09-21,1,edgar,,,,,
@@ -1231,19 +1243,6 @@ In manufacturing, insurance, defense and banking, buying runs on a clock. Every 
 Clean finds that window and gives agents and sales teams the strategy to win the deal.
 
 We're building the revenue intelligence every sales agent will run on.",B2B,SaaS,,San Francisco,CA,US,,,,,0,yc,,,,,
-c_5f9712b808aa,HABU,buildhabu.com,"HABU is an AI-native real estate developer that builds apartments and townhomes. We're not a SaaS company, we don't sell to other developers. We are the developer. 
-
-We have $33M of projects secured from 2 properties that will earn $1.1M in revenue. All within 60 days. 
-
-The HABU OS uses agentic workflows, advanced GIS mapping, and development-specific workflow automation to manage the end-to-end process. The result is 20% faster project schedules, 10% lower project costs, and 20% higher project returns. We can manage 5x more projects per FTE compared then a non-AI developer.
-
-Developers are service providers for project investors: they find land, construct buildings, and operate and sell them for a profit. Our customers don't care how the projects are sourced or managed, only that they are completed on time and produce the forecasted returns. 
-
-We're *not* long term property owners, strictly the service provider (merchant developer), so we don't need a carry a big balance sheet and can scale faster. We're highly capital efficient and asset light. 
-
-Starting first with multifamily in high-growth Sunbelt regions and our long term vision is to be national-scale developer of multiple asset types such as retail, mixed use, self storage, and EV/AV infrastructure. 
-
-The multifamily market is $165B per year and all of commercial real estate is $534B per year. ",Real Estate and Construction,"Hard Tech, Real Estate, Housing",,San Francisco,CA,US,,,,,0,yc,,,,,
 c_420890ddfc99,Vexo,vexoai.com,Vexo is an Always listening AI bracelet. that remembers everything you say and hooks up to your existing AI agents that you can control from your wrist.,Consumer,"AI-Enhanced Learning, Hardware, Productivity, Conversational AI, AI Assistant",,San Francisco,CA,US,,,,,0,yc,,,,,
 c_bb5d6f4ad9ac,Metalcraft,metalcraft.ai,"Metalcraft develops tasks that test how models analyze data, design experiments, and use evidence. ",B2B,"Reinforcement Learning, Data Labeling, AI",,San Francisco,CA,US,,,,,0,yc,,,,,
 c_afc6bf530d8f,OpenHack,openhack.com,"OpenHack is an always on AI Security Engineer. OpenHack understands your business, system design and developer intent like a real security engineer. It ingests all this context to find the hardest vulnerabilities through AI codebase scanning, AI pentesting and Supply Chain Security. It verifies and prioritizes vulnerabilities automatically, and filters out false positives like a real security engineer drastically reducing overhead.",B2B,"DevSecOps, Cybersecurity, AI",,San Francisco,CA,US,,,,,0,yc,,,,,
